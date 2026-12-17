@@ -1,11 +1,11 @@
 [
   {
     "id": 1,
-    "title": "羊年春晚官宣",
+    "title": "国务院对哈尔滨濒死猪肉事件挂牌督办",
     "category": "社会",
     "source": "今日头条",
-    "publishTime": "2026-12-17 07:51:52",
-    "heat": 18661455,
+    "publishTime": "2026-12-17 14:42:39",
+    "heat": 12864881,
     "trend": "rising",
     "sentiment": "neutral",
     "riskLevel": "medium",
@@ -13,14 +13,15 @@
     "isNew": true,
     "excerpt": "",
     "keywords": [
-      "羊年春晚",
-      "羊年春晚官宣"
+      "国务院对",
+      "哈尔滨濒",
+      "国务院对哈尔"
     ],
     "platform": "toutiao",
     "url": "https://www.toutiao.com/item//",
     "timeline": [
       {
-        "time": "07:51",
+        "time": "14:42",
         "title": "事件发现",
         "desc": "今日头条 监测到该热点",
         "isKey": true
@@ -40,11 +41,11 @@
   },
   {
     "id": 2,
-    "title": "特朗普建议领导人把玻璃席牌带回家",
+    "title": "个人养老金1.2万额度将清零",
     "category": "社会",
     "source": "今日头条",
-    "publishTime": "2026-12-17 07:51:52",
-    "heat": 16885583,
+    "publishTime": "2026-12-17 14:42:39",
+    "heat": 11640626,
     "trend": "rising",
     "sentiment": "neutral",
     "riskLevel": "medium",
@@ -52,15 +53,15 @@
     "isNew": true,
     "excerpt": "",
     "keywords": [
-      "特朗普建",
-      "议领导人",
-      "特朗普建议领"
+      "个人养老",
+      "金1.2",
+      "个人养老金1"
     ],
     "platform": "toutiao",
     "url": "https://www.toutiao.com/item//",
     "timeline": [
       {
-        "time": "07:51",
+        "time": "14:42",
         "title": "事件发现",
         "desc": "今日头条 监测到该热点",
         "isKey": true
@@ -80,29 +81,29 @@
   },
   {
     "id": 3,
-    "title": "一组“三农”成绩单请查收",
+    "title": "和平精英刺激杯突围赛次轮第一日",
     "category": "社会",
-    "source": "今日头条",
-    "publishTime": "2026-12-17 07:51:52",
-    "heat": 15278707,
+    "source": "抖音热榜",
+    "publishTime": "2026-12-17 14:42:39",
+    "heat": 11142976,
     "trend": "rising",
     "sentiment": "neutral",
     "riskLevel": "medium",
     "isHot": true,
     "isNew": true,
-    "excerpt": "",
+    "excerpt": "和平精英刺激杯突围赛次轮第一日...",
     "keywords": [
-      "一组“三",
-      "农”成绩",
-      "一组“三农”"
+      "和平精英",
+      "刺激杯突",
+      "和平精英刺激"
     ],
-    "platform": "toutiao",
-    "url": "https://www.toutiao.com/item//",
+    "platform": "douyin",
+    "url": "https://www.douyin.com/hot/2814103",
     "timeline": [
       {
-        "time": "07:51",
+        "time": "14:42",
         "title": "事件发现",
-        "desc": "今日头条 监测到该热点",
+        "desc": "抖音热榜 监测到该热点",
         "isKey": true
       }
     ],
@@ -120,34 +121,34 @@
   },
   {
     "id": 4,
-    "title": "特朗普：若美不卖 中国很快能造好芯片",
-    "category": "科技",
-    "source": "今日头条",
-    "publishTime": "2026-12-17 07:51:52",
-    "heat": 13824746,
+    "title": "卢拉回应拒绝签署G20宣言",
+    "category": "社会",
+    "source": "抖音热榜",
+    "publishTime": "2026-12-17 14:42:39",
+    "heat": 11076989,
     "trend": "rising",
-    "sentiment": "positive",
+    "sentiment": "neutral",
     "riskLevel": "medium",
     "isHot": true,
     "isNew": true,
-    "excerpt": "",
+    "excerpt": "卢拉回应拒绝签署G20宣言...",
     "keywords": [
-      "特朗普：",
-      "若美不卖",
-      "特朗普：若美"
+      "卢拉回应",
+      "拒绝签署",
+      "卢拉回应拒绝"
     ],
-    "platform": "toutiao",
-    "url": "https://www.toutiao.com/item//",
+    "platform": "douyin",
+    "url": "https://www.douyin.com/hot/2814490",
     "timeline": [
       {
-        "time": "07:51",
+        "time": "14:42",
         "title": "事件发现",
-        "desc": "今日头条 监测到该热点",
+        "desc": "抖音热榜 监测到该热点",
         "isKey": true
       }
     ],
     "analysis": {
-      "sentiment": "positive",
+      "sentiment": "neutral",
       "sentimentScore": 0.65,
       "riskAssessment": "medium",
       "trendPrediction": "待观察",
@@ -160,29 +161,29 @@
   },
   {
     "id": 5,
-    "title": "高市献媚意总理日官员神情错愕",
+    "title": "数看2026三农成绩单",
     "category": "社会",
-    "source": "今日头条",
-    "publishTime": "2026-12-17 07:51:52",
-    "heat": 12509147,
+    "source": "抖音热榜",
+    "publishTime": "2026-12-17 14:42:39",
+    "heat": 10848304,
     "trend": "rising",
     "sentiment": "neutral",
     "riskLevel": "medium",
     "isHot": true,
     "isNew": true,
-    "excerpt": "",
+    "excerpt": "数看2026三农成绩单...",
     "keywords": [
-      "高市献媚",
-      "意总理日",
-      "高市献媚意总"
+      "数看20",
+      "26三农",
+      "数看2026"
     ],
-    "platform": "toutiao",
-    "url": "https://www.toutiao.com/item//",
+    "platform": "douyin",
+    "url": "https://www.douyin.com/hot/2814372",
     "timeline": [
       {
-        "time": "07:51",
+        "time": "14:42",
         "title": "事件发现",
-        "desc": "今日头条 监测到该热点",
+        "desc": "抖音热榜 监测到该热点",
         "isKey": true
       }
     ],
@@ -200,27 +201,27 @@
   },
   {
     "id": 6,
-    "title": "羊年春晚主题主标识发布",
+    "title": "东北冰浮堪称抗冻挑战",
     "category": "社会",
     "source": "抖音热榜",
-    "publishTime": "2026-12-17 07:51:52",
-    "heat": 11825041,
+    "publishTime": "2026-12-17 14:42:39",
+    "heat": 10758354,
     "trend": "rising",
     "sentiment": "neutral",
     "riskLevel": "medium",
     "isHot": true,
     "isNew": true,
-    "excerpt": "羊年春晚主题主标识发布...",
+    "excerpt": "东北冰浮堪称抗冻挑战...",
     "keywords": [
-      "羊年春晚",
-      "主题主标",
-      "羊年春晚主题"
+      "东北冰浮",
+      "堪称抗冻",
+      "东北冰浮堪称"
     ],
     "platform": "douyin",
-    "url": "https://www.douyin.com/hot/2812518",
+    "url": "https://www.douyin.com/hot/2814276",
     "timeline": [
       {
-        "time": "07:51",
+        "time": "14:42",
         "title": "事件发现",
         "desc": "抖音热榜 监测到该热点",
         "isKey": true
@@ -240,34 +241,34 @@
   },
   {
     "id": 7,
-    "title": "莎拉弹劾案举证环节画上句号",
+    "title": "沃野“耕”新好“丰”景",
     "category": "社会",
     "source": "今日头条",
-    "publishTime": "2026-12-17 07:51:52",
-    "heat": 11318745,
+    "publishTime": "2026-12-17 14:42:39",
+    "heat": 10532874,
     "trend": "rising",
-    "sentiment": "neutral",
+    "sentiment": "positive",
     "riskLevel": "medium",
     "isHot": true,
     "isNew": true,
     "excerpt": "",
     "keywords": [
-      "莎拉弹劾",
-      "案举证环",
-      "莎拉弹劾案举"
+      "沃野“耕",
+      "”新好“",
+      "沃野“耕”新"
     ],
     "platform": "toutiao",
     "url": "https://www.toutiao.com/item//",
     "timeline": [
       {
-        "time": "07:51",
+        "time": "14:42",
         "title": "事件发现",
         "desc": "今日头条 监测到该热点",
         "isKey": true
       }
     ],
     "analysis": {
-      "sentiment": "neutral",
+      "sentiment": "positive",
       "sentimentScore": 0.65,
       "riskAssessment": "medium",
       "trendPrediction": "待观察",
@@ -280,34 +281,34 @@
   },
   {
     "id": 8,
-    "title": "菲副总统莎拉弹劾案今日裁决",
-    "category": "国际",
+    "title": "就好像你曾在我隔壁的班级",
+    "category": "社会",
     "source": "抖音热榜",
-    "publishTime": "2026-12-17 07:51:52",
-    "heat": 11113610,
+    "publishTime": "2026-12-17 14:42:39",
+    "heat": 10175121,
     "trend": "rising",
-    "sentiment": "neutral",
+    "sentiment": "positive",
     "riskLevel": "medium",
     "isHot": true,
     "isNew": true,
-    "excerpt": "菲副总统莎拉弹劾案今日裁决...",
+    "excerpt": "就好像你曾在我隔壁的班级...",
     "keywords": [
-      "菲副总统",
-      "莎拉弹劾",
-      "菲副总统莎拉"
+      "就好像你",
+      "曾在我隔",
+      "就好像你曾在"
     ],
     "platform": "douyin",
-    "url": "https://www.douyin.com/hot/2813388",
+    "url": "https://www.douyin.com/hot/2813841",
     "timeline": [
       {
-        "time": "07:51",
+        "time": "14:42",
         "title": "事件发现",
         "desc": "抖音热榜 监测到该热点",
         "isKey": true
       }
     ],
     "analysis": {
-      "sentiment": "neutral",
+      "sentiment": "positive",
       "sentimentScore": 0.65,
       "riskAssessment": "medium",
       "trendPrediction": "待观察",
@@ -320,27 +321,27 @@
   },
   {
     "id": 9,
-    "title": "海南自贸港发布封关一年成绩单",
+    "title": "抖音热点记忆2026",
     "category": "社会",
     "source": "抖音热榜",
-    "publishTime": "2026-12-17 07:51:52",
-    "heat": 11101726,
+    "publishTime": "2026-12-17 14:42:39",
+    "heat": 10113077,
     "trend": "rising",
     "sentiment": "neutral",
     "riskLevel": "medium",
     "isHot": true,
     "isNew": true,
-    "excerpt": "海南自贸港发布封关一年成绩单...",
+    "excerpt": "抖音热点记忆2026...",
     "keywords": [
-      "海南自贸",
-      "港发布封",
-      "海南自贸港发"
+      "抖音热点",
+      "记忆20",
+      "抖音热点记忆"
     ],
     "platform": "douyin",
-    "url": "https://www.douyin.com/hot/2812963",
+    "url": "https://www.douyin.com/hot/2813101",
     "timeline": [
       {
-        "time": "07:51",
+        "time": "14:42",
         "title": "事件发现",
         "desc": "抖音热榜 监测到该热点",
         "isKey": true
@@ -360,29 +361,29 @@
   },
   {
     "id": 10,
-    "title": "谷歌发布新版Gemini智能体",
+    "title": "博主晒捐100万截图实捐1毛钱被行拘",
     "category": "社会",
-    "source": "抖音热榜",
-    "publishTime": "2026-12-17 07:51:52",
-    "heat": 11090719,
+    "source": "今日头条",
+    "publishTime": "2026-12-17 14:42:39",
+    "heat": 9530538,
     "trend": "rising",
     "sentiment": "neutral",
     "riskLevel": "medium",
     "isHot": true,
     "isNew": true,
-    "excerpt": "谷歌发布新版Gemini智能体...",
+    "excerpt": "",
     "keywords": [
-      "谷歌发布",
-      "新版Ge",
-      "谷歌发布新版"
+      "博主晒捐",
+      "100万",
+      "博主晒捐10"
     ],
-    "platform": "douyin",
-    "url": "https://www.douyin.com/hot/2811761",
+    "platform": "toutiao",
+    "url": "https://www.toutiao.com/item//",
     "timeline": [
       {
-        "time": "07:51",
+        "time": "14:42",
         "title": "事件发现",
-        "desc": "抖音热榜 监测到该热点",
+        "desc": "今日头条 监测到该热点",
         "isKey": true
       }
     ],
@@ -400,27 +401,26 @@
   },
   {
     "id": 11,
-    "title": "火爆AI圈的JEPA到底是什么",
-    "category": "社会",
+    "title": "东北猫冬美食大赏",
+    "category": "美食",
     "source": "抖音热榜",
-    "publishTime": "2026-12-17 07:51:52",
-    "heat": 10518516,
+    "publishTime": "2026-12-17 14:42:39",
+    "heat": 8978007,
     "trend": "rising",
     "sentiment": "neutral",
     "riskLevel": "medium",
     "isHot": true,
     "isNew": true,
-    "excerpt": "火爆AI圈的JEPA到底是什么...",
+    "excerpt": "东北猫冬美食大赏...",
     "keywords": [
-      "火爆AI",
-      "圈的JE",
-      "火爆AI圈的"
+      "东北猫冬",
+      "东北猫冬美食"
     ],
     "platform": "douyin",
-    "url": "https://www.douyin.com/hot/2811637",
+    "url": "https://www.douyin.com/hot/2813837",
     "timeline": [
       {
-        "time": "07:51",
+        "time": "14:42",
         "title": "事件发现",
         "desc": "抖音热榜 监测到该热点",
         "isKey": true
@@ -440,27 +440,26 @@
   },
   {
     "id": 12,
-    "title": "抖音热点记忆2026",
-    "category": "社会",
+    "title": "展示我的跨年穿搭",
+    "category": "时尚",
     "source": "抖音热榜",
-    "publishTime": "2026-12-17 07:51:52",
-    "heat": 10486190,
+    "publishTime": "2026-12-17 14:42:39",
+    "heat": 8756987,
     "trend": "rising",
     "sentiment": "neutral",
     "riskLevel": "medium",
     "isHot": true,
     "isNew": true,
-    "excerpt": "抖音热点记忆2026...",
+    "excerpt": "展示我的跨年穿搭...",
     "keywords": [
-      "抖音热点",
-      "记忆20",
-      "抖音热点记忆"
+      "展示我的",
+      "展示我的跨年"
     ],
     "platform": "douyin",
-    "url": "https://www.douyin.com/hot/2813101",
+    "url": "https://www.douyin.com/hot/2812891",
     "timeline": [
       {
-        "time": "07:51",
+        "time": "14:42",
         "title": "事件发现",
         "desc": "抖音热榜 监测到该热点",
         "isKey": true
@@ -480,11 +479,11 @@
   },
   {
     "id": 13,
-    "title": "英伟达价值2亿美元芯片被盗",
-    "category": "科技",
+    "title": "欧盟同意全面开启乌入盟谈判",
+    "category": "社会",
     "source": "今日头条",
-    "publishTime": "2026-12-17 07:51:52",
-    "heat": 10241624,
+    "publishTime": "2026-12-17 14:42:39",
+    "heat": 8623588,
     "trend": "rising",
     "sentiment": "neutral",
     "riskLevel": "medium",
@@ -492,15 +491,15 @@
     "isNew": true,
     "excerpt": "",
     "keywords": [
-      "英伟达价",
-      "值2亿美",
-      "英伟达价值2"
+      "欧盟同意",
+      "全面开启",
+      "欧盟同意全面"
     ],
     "platform": "toutiao",
     "url": "https://www.toutiao.com/item//",
     "timeline": [
       {
-        "time": "07:51",
+        "time": "14:42",
         "title": "事件发现",
         "desc": "今日头条 监测到该热点",
         "isKey": true
@@ -520,27 +519,27 @@
   },
   {
     "id": 14,
-    "title": "C罗双响获生涯991球",
+    "title": "我国团队刷新超导转变温度纪录",
     "category": "社会",
     "source": "抖音热榜",
-    "publishTime": "2026-12-17 07:51:52",
-    "heat": 9340891,
+    "publishTime": "2026-12-17 14:42:39",
+    "heat": 8411162,
     "trend": "rising",
     "sentiment": "neutral",
     "riskLevel": "medium",
     "isHot": true,
     "isNew": true,
-    "excerpt": "C罗双响获生涯991球...",
+    "excerpt": "我国团队刷新超导转变温度纪录...",
     "keywords": [
-      "C罗双响",
-      "获生涯9",
-      "C罗双响获生"
+      "我国团队",
+      "刷新超导",
+      "我国团队刷新"
     ],
     "platform": "douyin",
-    "url": "https://www.douyin.com/hot/2812186",
+    "url": "https://www.douyin.com/hot/2812337",
     "timeline": [
       {
-        "time": "07:51",
+        "time": "14:42",
         "title": "事件发现",
         "desc": "抖音热榜 监测到该热点",
         "isKey": true
@@ -560,34 +559,34 @@
   },
   {
     "id": 15,
-    "title": "好朋友是生活的解药",
+    "title": "2026旅行收官特别鸣谢",
     "category": "社会",
     "source": "抖音热榜",
-    "publishTime": "2026-12-17 07:51:52",
-    "heat": 9326546,
+    "publishTime": "2026-12-17 14:42:39",
+    "heat": 8407881,
     "trend": "rising",
-    "sentiment": "positive",
+    "sentiment": "neutral",
     "riskLevel": "medium",
     "isHot": true,
     "isNew": true,
-    "excerpt": "好朋友是生活的解药...",
+    "excerpt": "2026旅行收官特别鸣谢...",
     "keywords": [
-      "好朋友是",
-      "生活的解",
-      "好朋友是生活"
+      "2026",
+      "旅行收官",
+      "2026旅行"
     ],
     "platform": "douyin",
-    "url": "https://www.douyin.com/hot/2810047",
+    "url": "https://www.douyin.com/hot/2813625",
     "timeline": [
       {
-        "time": "07:51",
+        "time": "14:42",
         "title": "事件发现",
         "desc": "抖音热榜 监测到该热点",
         "isKey": true
       }
     ],
     "analysis": {
-      "sentiment": "positive",
+      "sentiment": "neutral",
       "sentimentScore": 0.65,
       "riskAssessment": "medium",
       "trendPrediction": "待观察",
@@ -600,27 +599,27 @@
   },
   {
     "id": 16,
-    "title": "我国团队刷新超导转变温度纪录",
+    "title": "雪中悍刀行动画开播",
     "category": "社会",
     "source": "抖音热榜",
-    "publishTime": "2026-12-17 07:51:52",
-    "heat": 9278464,
+    "publishTime": "2026-12-17 14:42:39",
+    "heat": 8406116,
     "trend": "rising",
     "sentiment": "neutral",
     "riskLevel": "medium",
     "isHot": true,
     "isNew": true,
-    "excerpt": "我国团队刷新超导转变温度纪录...",
+    "excerpt": "雪中悍刀行动画开播...",
     "keywords": [
-      "我国团队",
-      "刷新超导",
-      "我国团队刷新"
+      "雪中悍刀",
+      "行动画开",
+      "雪中悍刀行动"
     ],
     "platform": "douyin",
-    "url": "https://www.douyin.com/hot/2812337",
+    "url": "https://www.douyin.com/hot/2813172",
     "timeline": [
       {
-        "time": "07:51",
+        "time": "14:42",
         "title": "事件发现",
         "desc": "抖音热榜 监测到该热点",
         "isKey": true
@@ -640,29 +639,29 @@
   },
   {
     "id": 17,
-    "title": "村支书自制除雪神器连夜清雪",
-    "category": "社会",
-    "source": "今日头条",
-    "publishTime": "2026-12-17 07:51:52",
-    "heat": 9267004,
+    "title": "菲律宾副总统莎拉被弹劾",
+    "category": "国际",
+    "source": "抖音热榜",
+    "publishTime": "2026-12-17 14:42:39",
+    "heat": 8297968,
     "trend": "rising",
     "sentiment": "neutral",
     "riskLevel": "medium",
     "isHot": true,
     "isNew": true,
-    "excerpt": "",
+    "excerpt": "菲律宾副总统莎拉被弹劾...",
     "keywords": [
-      "村支书自",
-      "制除雪神",
-      "村支书自制除"
+      "菲律宾副",
+      "总统莎拉",
+      "菲律宾副总统"
     ],
-    "platform": "toutiao",
-    "url": "https://www.toutiao.com/item//",
+    "platform": "douyin",
+    "url": "https://www.douyin.com/hot/2813918",
     "timeline": [
       {
-        "time": "07:51",
+        "time": "14:42",
         "title": "事件发现",
-        "desc": "今日头条 监测到该热点",
+        "desc": "抖音热榜 监测到该热点",
         "isKey": true
       }
     ],
@@ -680,27 +679,27 @@
   },
   {
     "id": 18,
-    "title": "雪中悍刀行动画开播",
+    "title": "云初令破万全员发福利",
     "category": "社会",
     "source": "抖音热榜",
-    "publishTime": "2026-12-17 07:51:52",
-    "heat": 9246441,
+    "publishTime": "2026-12-17 14:42:39",
+    "heat": 8118118,
     "trend": "rising",
     "sentiment": "neutral",
     "riskLevel": "medium",
     "isHot": true,
     "isNew": true,
-    "excerpt": "雪中悍刀行动画开播...",
+    "excerpt": "云初令破万全员发福利...",
     "keywords": [
-      "雪中悍刀",
-      "行动画开",
-      "雪中悍刀行动"
+      "云初令破",
+      "万全员发",
+      "云初令破万全"
     ],
     "platform": "douyin",
-    "url": "https://www.douyin.com/hot/2813172",
+    "url": "https://www.douyin.com/hot/2814390",
     "timeline": [
       {
-        "time": "07:51",
+        "time": "14:42",
         "title": "事件发现",
         "desc": "抖音热榜 监测到该热点",
         "isKey": true
@@ -720,27 +719,27 @@
   },
   {
     "id": 19,
-    "title": "弥补了无法坐滚筒洗衣机的遗憾",
+    "title": "巴黎球星K77入驻抖音",
     "category": "社会",
     "source": "抖音热榜",
-    "publishTime": "2026-12-17 07:51:52",
-    "heat": 9236332,
+    "publishTime": "2026-12-17 14:42:39",
+    "heat": 8116865,
     "trend": "rising",
     "sentiment": "neutral",
     "riskLevel": "medium",
     "isHot": true,
     "isNew": true,
-    "excerpt": "弥补了无法坐滚筒洗衣机的遗憾...",
+    "excerpt": "巴黎球星K77入驻抖音...",
     "keywords": [
-      "弥补了无",
-      "法坐滚筒",
-      "弥补了无法坐"
+      "巴黎球星",
+      "K77入",
+      "巴黎球星K7"
     ],
     "platform": "douyin",
-    "url": "https://www.douyin.com/hot/2809554",
+    "url": "https://www.douyin.com/hot/2814210",
     "timeline": [
       {
-        "time": "07:51",
+        "time": "14:42",
         "title": "事件发现",
         "desc": "抖音热榜 监测到该热点",
         "isKey": true
@@ -760,14 +759,94 @@
   },
   {
     "id": 20,
+    "title": "菲律宾副总统莎拉被定罪免职",
+    "category": "国际",
+    "source": "今日头条",
+    "publishTime": "2026-12-17 14:42:39",
+    "heat": 7802945,
+    "trend": "stable",
+    "sentiment": "neutral",
+    "riskLevel": "low",
+    "isHot": true,
+    "isNew": true,
+    "excerpt": "",
+    "keywords": [
+      "菲律宾副",
+      "总统莎拉",
+      "菲律宾副总统"
+    ],
+    "platform": "toutiao",
+    "url": "https://www.toutiao.com/item//",
+    "timeline": [
+      {
+        "time": "14:42",
+        "title": "事件发现",
+        "desc": "今日头条 监测到该热点",
+        "isKey": true
+      }
+    ],
+    "analysis": {
+      "sentiment": "neutral",
+      "sentimentScore": 0.65,
+      "riskAssessment": "low",
+      "trendPrediction": "待观察",
+      "keyPoints": [
+        "事件正在发展中",
+        "需持续关注官方通报",
+        "建议跟踪后续报道"
+      ]
+    }
+  },
+  {
+    "id": 21,
+    "title": "湖北将再迎大范围雨雪天气",
+    "category": "社会",
+    "source": "抖音热榜",
+    "publishTime": "2026-12-17 14:42:39",
+    "heat": 7796670,
+    "trend": "stable",
+    "sentiment": "neutral",
+    "riskLevel": "low",
+    "isHot": true,
+    "isNew": true,
+    "excerpt": "湖北将再迎大范围雨雪天气...",
+    "keywords": [
+      "湖北将再",
+      "迎大范围",
+      "湖北将再迎大"
+    ],
+    "platform": "douyin",
+    "url": "https://www.douyin.com/hot/2813041",
+    "timeline": [
+      {
+        "time": "14:42",
+        "title": "事件发现",
+        "desc": "抖音热榜 监测到该热点",
+        "isKey": true
+      }
+    ],
+    "analysis": {
+      "sentiment": "neutral",
+      "sentimentScore": 0.65,
+      "riskAssessment": "low",
+      "trendPrediction": "待观察",
+      "keyPoints": [
+        "事件正在发展中",
+        "需持续关注官方通报",
+        "建议跟踪后续报道"
+      ]
+    }
+  },
+  {
+    "id": 22,
     "title": "许宏宇用Seedance创作AI短片",
     "category": "社会",
     "source": "抖音热榜",
-    "publishTime": "2026-12-17 07:51:52",
-    "heat": 9235719,
-    "trend": "rising",
+    "publishTime": "2026-12-17 14:42:39",
+    "heat": 7793721,
+    "trend": "stable",
     "sentiment": "neutral",
-    "riskLevel": "medium",
+    "riskLevel": "low",
     "isHot": true,
     "isNew": true,
     "excerpt": "许宏宇用Seedance创作AI短片...",
@@ -780,7 +859,7 @@
     "url": "https://www.douyin.com/hot/2810984",
     "timeline": [
       {
-        "time": "07:51",
+        "time": "14:42",
         "title": "事件发现",
         "desc": "抖音热榜 监测到该热点",
         "isKey": true
@@ -789,87 +868,7 @@
     "analysis": {
       "sentiment": "neutral",
       "sentimentScore": 0.65,
-      "riskAssessment": "medium",
-      "trendPrediction": "待观察",
-      "keyPoints": [
-        "事件正在发展中",
-        "需持续关注官方通报",
-        "建议跟踪后续报道"
-      ]
-    }
-  },
-  {
-    "id": 21,
-    "title": "“冷泡茶里有致命毒素”不实",
-    "category": "社会",
-    "source": "抖音热榜",
-    "publishTime": "2026-12-17 07:51:52",
-    "heat": 9187057,
-    "trend": "rising",
-    "sentiment": "neutral",
-    "riskLevel": "medium",
-    "isHot": true,
-    "isNew": true,
-    "excerpt": "“冷泡茶里有致命毒素”不实...",
-    "keywords": [
-      "“冷泡茶",
-      "里有致命",
-      "“冷泡茶里有"
-    ],
-    "platform": "douyin",
-    "url": "https://www.douyin.com/hot/2813359",
-    "timeline": [
-      {
-        "time": "07:51",
-        "title": "事件发现",
-        "desc": "抖音热榜 监测到该热点",
-        "isKey": true
-      }
-    ],
-    "analysis": {
-      "sentiment": "neutral",
-      "sentimentScore": 0.65,
-      "riskAssessment": "medium",
-      "trendPrediction": "待观察",
-      "keyPoints": [
-        "事件正在发展中",
-        "需持续关注官方通报",
-        "建议跟踪后续报道"
-      ]
-    }
-  },
-  {
-    "id": 22,
-    "title": "火箭战胜雄鹿终结连败",
-    "category": "社会",
-    "source": "抖音热榜",
-    "publishTime": "2026-12-17 07:51:52",
-    "heat": 9160554,
-    "trend": "rising",
-    "sentiment": "neutral",
-    "riskLevel": "medium",
-    "isHot": true,
-    "isNew": true,
-    "excerpt": "火箭战胜雄鹿终结连败...",
-    "keywords": [
-      "火箭战胜",
-      "雄鹿终结",
-      "火箭战胜雄鹿"
-    ],
-    "platform": "douyin",
-    "url": "https://www.douyin.com/hot/2813042",
-    "timeline": [
-      {
-        "time": "07:51",
-        "title": "事件发现",
-        "desc": "抖音热榜 监测到该热点",
-        "isKey": true
-      }
-    ],
-    "analysis": {
-      "sentiment": "neutral",
-      "sentimentScore": 0.65,
-      "riskAssessment": "medium",
+      "riskAssessment": "low",
       "trendPrediction": "待观察",
       "keyPoints": [
         "事件正在发展中",
@@ -880,26 +879,27 @@
   },
   {
     "id": 23,
-    "title": "湖人险胜森林狼",
+    "title": "大爷大妈用锅碗瓢盆奏响合唱乐章",
     "category": "社会",
     "source": "抖音热榜",
-    "publishTime": "2026-12-17 07:51:52",
-    "heat": 9152119,
-    "trend": "rising",
+    "publishTime": "2026-12-17 14:42:39",
+    "heat": 7778906,
+    "trend": "stable",
     "sentiment": "neutral",
-    "riskLevel": "medium",
+    "riskLevel": "low",
     "isHot": true,
     "isNew": true,
-    "excerpt": "湖人险胜森林狼...",
+    "excerpt": "大爷大妈用锅碗瓢盆奏响合唱乐章...",
     "keywords": [
-      "湖人险胜",
-      "湖人险胜森林"
+      "大爷大妈",
+      "用锅碗瓢",
+      "大爷大妈用锅"
     ],
     "platform": "douyin",
-    "url": "https://www.douyin.com/hot/2813312",
+    "url": "https://www.douyin.com/hot/2814424",
     "timeline": [
       {
-        "time": "07:51",
+        "time": "14:42",
         "title": "事件发现",
         "desc": "抖音热榜 监测到该热点",
         "isKey": true
@@ -908,7 +908,7 @@
     "analysis": {
       "sentiment": "neutral",
       "sentimentScore": 0.65,
-      "riskAssessment": "medium",
+      "riskAssessment": "low",
       "trendPrediction": "待观察",
       "keyPoints": [
         "事件正在发展中",
@@ -919,36 +919,36 @@
   },
   {
     "id": 24,
-    "title": "泽连斯基突访法国与马克龙会晤",
+    "title": "豆包工作日活突破1200万",
     "category": "社会",
     "source": "抖音热榜",
-    "publishTime": "2026-12-17 07:51:52",
-    "heat": 9138341,
-    "trend": "rising",
-    "sentiment": "neutral",
-    "riskLevel": "medium",
+    "publishTime": "2026-12-17 14:42:39",
+    "heat": 7772322,
+    "trend": "stable",
+    "sentiment": "positive",
+    "riskLevel": "low",
     "isHot": true,
     "isNew": true,
-    "excerpt": "泽连斯基突访法国与马克龙会晤...",
+    "excerpt": "豆包工作日活突破1200万...",
     "keywords": [
-      "泽连斯基",
-      "突访法国",
-      "泽连斯基突访"
+      "豆包工作",
+      "日活突破",
+      "豆包工作日活"
     ],
     "platform": "douyin",
-    "url": "https://www.douyin.com/hot/2812318",
+    "url": "https://www.douyin.com/hot/2810862",
     "timeline": [
       {
-        "time": "07:51",
+        "time": "14:42",
         "title": "事件发现",
         "desc": "抖音热榜 监测到该热点",
         "isKey": true
       }
     ],
     "analysis": {
-      "sentiment": "neutral",
+      "sentiment": "positive",
       "sentimentScore": 0.65,
-      "riskAssessment": "medium",
+      "riskAssessment": "low",
       "trendPrediction": "待观察",
       "keyPoints": [
         "事件正在发展中",
@@ -959,27 +959,27 @@
   },
   {
     "id": 25,
-    "title": "东契奇复出首节砍下31分",
+    "title": "甜妹都来挑战兔帽分屏手势舞",
     "category": "社会",
     "source": "抖音热榜",
-    "publishTime": "2026-12-17 07:51:52",
-    "heat": 9137973,
-    "trend": "rising",
+    "publishTime": "2026-12-17 14:42:39",
+    "heat": 7765214,
+    "trend": "stable",
     "sentiment": "neutral",
-    "riskLevel": "medium",
+    "riskLevel": "low",
     "isHot": true,
     "isNew": true,
-    "excerpt": "东契奇复出首节砍下31分...",
+    "excerpt": "甜妹都来挑战兔帽分屏手势舞...",
     "keywords": [
-      "东契奇复",
-      "出首节砍",
-      "东契奇复出首"
+      "甜妹都来",
+      "挑战兔帽",
+      "甜妹都来挑战"
     ],
     "platform": "douyin",
-    "url": "https://www.douyin.com/hot/2812927",
+    "url": "https://www.douyin.com/hot/2814150",
     "timeline": [
       {
-        "time": "07:51",
+        "time": "14:42",
         "title": "事件发现",
         "desc": "抖音热榜 监测到该热点",
         "isKey": true
@@ -988,7 +988,7 @@
     "analysis": {
       "sentiment": "neutral",
       "sentimentScore": 0.65,
-      "riskAssessment": "medium",
+      "riskAssessment": "low",
       "trendPrediction": "待观察",
       "keyPoints": [
         "事件正在发展中",
@@ -999,27 +999,27 @@
   },
   {
     "id": 26,
-    "title": "异环1.6版本上线",
+    "title": "女摄的权威我先知先觉",
     "category": "社会",
     "source": "抖音热榜",
-    "publishTime": "2026-12-17 07:51:52",
-    "heat": 9135413,
-    "trend": "rising",
+    "publishTime": "2026-12-17 14:42:39",
+    "heat": 7759740,
+    "trend": "stable",
     "sentiment": "neutral",
-    "riskLevel": "medium",
+    "riskLevel": "low",
     "isHot": true,
     "isNew": true,
-    "excerpt": "异环1.6版本上线...",
+    "excerpt": "女摄的权威我先知先觉...",
     "keywords": [
-      "异环1.",
-      "6版本上",
-      "异环1.6版"
+      "女摄的权",
+      "威我先知",
+      "女摄的权威我"
     ],
     "platform": "douyin",
-    "url": "https://www.douyin.com/hot/2812886",
+    "url": "https://www.douyin.com/hot/2812890",
     "timeline": [
       {
-        "time": "07:51",
+        "time": "14:42",
         "title": "事件发现",
         "desc": "抖音热榜 监测到该热点",
         "isKey": true
@@ -1028,7 +1028,7 @@
     "analysis": {
       "sentiment": "neutral",
       "sentimentScore": 0.65,
-      "riskAssessment": "medium",
+      "riskAssessment": "low",
       "trendPrediction": "待观察",
       "keyPoints": [
         "事件正在发展中",
@@ -1039,36 +1039,36 @@
   },
   {
     "id": 27,
-    "title": "骑士130:112大胜魔术",
+    "title": "霍启刚接棒霍震霆任香港奥委会会长",
     "category": "社会",
-    "source": "抖音热榜",
-    "publishTime": "2026-12-17 07:51:52",
-    "heat": 9125430,
-    "trend": "rising",
+    "source": "今日头条",
+    "publishTime": "2026-12-17 14:42:39",
+    "heat": 7060396,
+    "trend": "stable",
     "sentiment": "neutral",
-    "riskLevel": "medium",
+    "riskLevel": "low",
     "isHot": true,
     "isNew": true,
-    "excerpt": "骑士130:112大胜魔术...",
+    "excerpt": "",
     "keywords": [
-      "骑士13",
-      "0:11",
-      "骑士130:"
+      "霍启刚接",
+      "棒霍震霆",
+      "霍启刚接棒霍"
     ],
-    "platform": "douyin",
-    "url": "https://www.douyin.com/hot/2812798",
+    "platform": "toutiao",
+    "url": "https://www.toutiao.com/item//",
     "timeline": [
       {
-        "time": "07:51",
+        "time": "14:42",
         "title": "事件发现",
-        "desc": "抖音热榜 监测到该热点",
+        "desc": "今日头条 监测到该热点",
         "isKey": true
       }
     ],
     "analysis": {
       "sentiment": "neutral",
       "sentimentScore": 0.65,
-      "riskAssessment": "medium",
+      "riskAssessment": "low",
       "trendPrediction": "待观察",
       "keyPoints": [
         "事件正在发展中",
@@ -1079,35 +1079,36 @@
   },
   {
     "id": 28,
-    "title": "爱到尽头覆水难收",
+    "title": "2030年全国算力或将吃掉8个三峡大坝",
     "category": "社会",
-    "source": "抖音热榜",
-    "publishTime": "2026-12-17 07:51:52",
-    "heat": 9104106,
-    "trend": "rising",
+    "source": "今日头条",
+    "publishTime": "2026-12-17 14:42:39",
+    "heat": 6388511,
+    "trend": "stable",
     "sentiment": "neutral",
-    "riskLevel": "medium",
+    "riskLevel": "low",
     "isHot": true,
     "isNew": true,
-    "excerpt": "爱到尽头覆水难收...",
+    "excerpt": "",
     "keywords": [
-      "爱到尽头",
-      "爱到尽头覆水"
+      "2030",
+      "年全国算",
+      "2030年全"
     ],
-    "platform": "douyin",
-    "url": "https://www.douyin.com/hot/2810821",
+    "platform": "toutiao",
+    "url": "https://www.toutiao.com/item//",
     "timeline": [
       {
-        "time": "07:51",
+        "time": "14:42",
         "title": "事件发现",
-        "desc": "抖音热榜 监测到该热点",
+        "desc": "今日头条 监测到该热点",
         "isKey": true
       }
     ],
     "analysis": {
       "sentiment": "neutral",
       "sentimentScore": 0.65,
-      "riskAssessment": "medium",
+      "riskAssessment": "low",
       "trendPrediction": "待观察",
       "keyPoints": [
         "事件正在发展中",
@@ -1118,36 +1119,36 @@
   },
   {
     "id": 29,
-    "title": "中国海上风电规模技术“双领跑”",
+    "title": "一顿好早餐要有“双蛋白”",
     "category": "社会",
     "source": "今日头条",
-    "publishTime": "2026-12-17 07:51:52",
-    "heat": 8385132,
-    "trend": "rising",
-    "sentiment": "neutral",
-    "riskLevel": "medium",
+    "publishTime": "2026-12-17 14:42:39",
+    "heat": 5780563,
+    "trend": "stable",
+    "sentiment": "positive",
+    "riskLevel": "low",
     "isHot": true,
     "isNew": true,
     "excerpt": "",
     "keywords": [
-      "中国海上",
-      "风电规模",
-      "中国海上风电"
+      "一顿好早",
+      "餐要有“",
+      "一顿好早餐要"
     ],
     "platform": "toutiao",
     "url": "https://www.toutiao.com/item//",
     "timeline": [
       {
-        "time": "07:51",
+        "time": "14:42",
         "title": "事件发现",
         "desc": "今日头条 监测到该热点",
         "isKey": true
       }
     ],
     "analysis": {
-      "sentiment": "neutral",
+      "sentiment": "positive",
       "sentimentScore": 0.65,
-      "riskAssessment": "medium",
+      "riskAssessment": "low",
       "trendPrediction": "待观察",
       "keyPoints": [
         "事件正在发展中",
@@ -1158,36 +1159,36 @@
   },
   {
     "id": 30,
-    "title": "美民主党人称将调查库什纳和威特科夫",
+    "title": "人民日报：对濒死猪肉必须一查到底",
     "category": "社会",
     "source": "今日头条",
-    "publishTime": "2026-12-17 07:51:52",
-    "heat": 7587181,
+    "publishTime": "2026-12-17 14:42:39",
+    "heat": 5230470,
     "trend": "stable",
-    "sentiment": "negative",
-    "riskLevel": "high",
+    "sentiment": "neutral",
+    "riskLevel": "low",
     "isHot": true,
     "isNew": true,
     "excerpt": "",
     "keywords": [
-      "美民主党",
-      "人称将调",
-      "美民主党人称"
+      "人民日报",
+      "：对濒死",
+      "人民日报：对"
     ],
     "platform": "toutiao",
     "url": "https://www.toutiao.com/item//",
     "timeline": [
       {
-        "time": "07:51",
+        "time": "14:42",
         "title": "事件发现",
         "desc": "今日头条 监测到该热点",
         "isKey": true
       }
     ],
     "analysis": {
-      "sentiment": "negative",
+      "sentiment": "neutral",
       "sentimentScore": 0.65,
-      "riskAssessment": "high",
+      "riskAssessment": "low",
       "trendPrediction": "待观察",
       "keyPoints": [
         "事件正在发展中",
@@ -1198,27 +1199,26 @@
   },
   {
     "id": 31,
-    "title": "网传“河南濮阳地震了”不实",
+    "title": "A股再现奇葩炒作",
     "category": "社会",
     "source": "今日头条",
-    "publishTime": "2026-12-17 07:51:52",
-    "heat": 6865165,
+    "publishTime": "2026-12-17 14:42:39",
+    "heat": 4732725,
     "trend": "stable",
     "sentiment": "neutral",
     "riskLevel": "low",
-    "isHot": true,
+    "isHot": false,
     "isNew": true,
     "excerpt": "",
     "keywords": [
-      "网传“河",
-      "南濮阳地",
-      "网传“河南濮"
+      "A股再现",
+      "A股再现奇葩"
     ],
     "platform": "toutiao",
     "url": "https://www.toutiao.com/item//",
     "timeline": [
       {
-        "time": "07:51",
+        "time": "14:42",
         "title": "事件发现",
         "desc": "今日头条 监测到该热点",
         "isKey": true
@@ -1238,27 +1238,27 @@
   },
   {
     "id": 32,
-    "title": "电动CC最美大众轿车L5上市",
+    "title": "网传“甘肃定西5.8级地震”不实",
     "category": "社会",
     "source": "今日头条",
-    "publishTime": "2026-12-17 07:51:52",
-    "heat": 6211858,
+    "publishTime": "2026-12-17 14:42:39",
+    "heat": 4282347,
     "trend": "stable",
     "sentiment": "neutral",
     "riskLevel": "low",
-    "isHot": true,
+    "isHot": false,
     "isNew": true,
     "excerpt": "",
     "keywords": [
-      "电动CC",
-      "最美大众",
-      "电动CC最美"
+      "网传“甘",
+      "肃定西5",
+      "网传“甘肃定"
     ],
     "platform": "toutiao",
     "url": "https://www.toutiao.com/item//",
     "timeline": [
       {
-        "time": "07:51",
+        "time": "14:42",
         "title": "事件发现",
         "desc": "今日头条 监测到该热点",
         "isKey": true
@@ -1278,27 +1278,27 @@
   },
   {
     "id": 33,
-    "title": "印度女演员分享15天中国旅行见闻",
-    "category": "娱乐",
+    "title": "刘亦菲亮相深圳线下活动",
+    "category": "社会",
     "source": "今日头条",
-    "publishTime": "2026-12-17 07:51:52",
-    "heat": 5620722,
+    "publishTime": "2026-12-17 14:42:39",
+    "heat": 3874827,
     "trend": "stable",
     "sentiment": "neutral",
     "riskLevel": "low",
-    "isHot": true,
+    "isHot": false,
     "isNew": true,
     "excerpt": "",
     "keywords": [
-      "印度女演",
-      "员分享1",
-      "印度女演员分"
+      "刘亦菲亮",
+      "相深圳线",
+      "刘亦菲亮相深"
     ],
     "platform": "toutiao",
     "url": "https://www.toutiao.com/item//",
     "timeline": [
       {
-        "time": "07:51",
+        "time": "14:42",
         "title": "事件发现",
         "desc": "今日头条 监测到该热点",
         "isKey": true
@@ -1318,36 +1318,36 @@
   },
   {
     "id": 34,
-    "title": "家长错抱孩子4年医院成立工作组调查",
+    "title": "高市在G20告了中国三状被无视",
     "category": "社会",
     "source": "今日头条",
-    "publishTime": "2026-12-17 07:51:52",
-    "heat": 5085839,
+    "publishTime": "2026-12-17 14:42:39",
+    "heat": 3506089,
     "trend": "stable",
-    "sentiment": "negative",
-    "riskLevel": "high",
-    "isHot": true,
+    "sentiment": "neutral",
+    "riskLevel": "low",
+    "isHot": false,
     "isNew": true,
     "excerpt": "",
     "keywords": [
-      "家长错抱",
-      "孩子4年",
-      "家长错抱孩子"
+      "高市在G",
+      "20告了",
+      "高市在G20"
     ],
     "platform": "toutiao",
     "url": "https://www.toutiao.com/item//",
     "timeline": [
       {
-        "time": "07:51",
+        "time": "14:42",
         "title": "事件发现",
         "desc": "今日头条 监测到该热点",
         "isKey": true
       }
     ],
     "analysis": {
-      "sentiment": "negative",
+      "sentiment": "neutral",
       "sentimentScore": 0.65,
-      "riskAssessment": "high",
+      "riskAssessment": "low",
       "trendPrediction": "待观察",
       "keyPoints": [
         "事件正在发展中",
@@ -1358,11 +1358,11 @@
   },
   {
     "id": 35,
-    "title": "日记者批高市夸大日美会晤规格",
+    "title": "班主任允许学生打半小时雪仗",
     "category": "社会",
     "source": "今日头条",
-    "publishTime": "2026-12-17 07:51:52",
-    "heat": 4601858,
+    "publishTime": "2026-12-17 14:42:39",
+    "heat": 3172440,
     "trend": "stable",
     "sentiment": "neutral",
     "riskLevel": "low",
@@ -1370,15 +1370,15 @@
     "isNew": true,
     "excerpt": "",
     "keywords": [
-      "日记者批",
-      "高市夸大",
-      "日记者批高市"
+      "班主任允",
+      "许学生打",
+      "班主任允许学"
     ],
     "platform": "toutiao",
     "url": "https://www.toutiao.com/item//",
     "timeline": [
       {
-        "time": "07:51",
+        "time": "14:42",
         "title": "事件发现",
         "desc": "今日头条 监测到该热点",
         "isKey": true
@@ -1398,11 +1398,11 @@
   },
   {
     "id": 36,
-    "title": "C罗打破尘封近90年头球纪录",
+    "title": "莎拉39岁弟弟或接棒参加菲大选",
     "category": "社会",
     "source": "今日头条",
-    "publishTime": "2026-12-17 07:51:52",
-    "heat": 4163933,
+    "publishTime": "2026-12-17 14:42:39",
+    "heat": 2870543,
     "trend": "stable",
     "sentiment": "neutral",
     "riskLevel": "low",
@@ -1410,15 +1410,15 @@
     "isNew": true,
     "excerpt": "",
     "keywords": [
-      "C罗打破",
-      "尘封近9",
-      "C罗打破尘封"
+      "莎拉39",
+      "岁弟弟或",
+      "莎拉39岁弟"
     ],
     "platform": "toutiao",
     "url": "https://www.toutiao.com/item//",
     "timeline": [
       {
-        "time": "07:51",
+        "time": "14:42",
         "title": "事件发现",
         "desc": "今日头条 监测到该热点",
         "isKey": true
@@ -1438,36 +1438,36 @@
   },
   {
     "id": 37,
-    "title": "尼泊尔谴责以军炮击致维和人员死亡",
-    "category": "社会",
+    "title": "印度女演员感叹凌晨1点中国这么安全",
+    "category": "娱乐",
     "source": "今日头条",
-    "publishTime": "2026-12-17 07:51:52",
-    "heat": 3767682,
+    "publishTime": "2026-12-17 14:42:39",
+    "heat": 2597374,
     "trend": "stable",
-    "sentiment": "negative",
-    "riskLevel": "high",
+    "sentiment": "neutral",
+    "riskLevel": "low",
     "isHot": false,
     "isNew": true,
     "excerpt": "",
     "keywords": [
-      "尼泊尔谴",
-      "责以军炮",
-      "尼泊尔谴责以"
+      "印度女演",
+      "员感叹凌",
+      "印度女演员感"
     ],
     "platform": "toutiao",
     "url": "https://www.toutiao.com/item//",
     "timeline": [
       {
-        "time": "07:51",
+        "time": "14:42",
         "title": "事件发现",
         "desc": "今日头条 监测到该热点",
         "isKey": true
       }
     ],
     "analysis": {
-      "sentiment": "negative",
+      "sentiment": "neutral",
       "sentimentScore": 0.65,
-      "riskAssessment": "high",
+      "riskAssessment": "low",
       "trendPrediction": "待观察",
       "keyPoints": [
         "事件正在发展中",
@@ -1478,11 +1478,11 @@
   },
   {
     "id": 38,
-    "title": "出租车被困校园4人合力推车",
+    "title": "俄军为何不敢用车臣部队",
     "category": "社会",
     "source": "今日头条",
-    "publishTime": "2026-12-17 07:51:52",
-    "heat": 3409140,
+    "publishTime": "2026-12-17 14:42:39",
+    "heat": 2350201,
     "trend": "stable",
     "sentiment": "neutral",
     "riskLevel": "low",
@@ -1490,15 +1490,15 @@
     "isNew": true,
     "excerpt": "",
     "keywords": [
-      "出租车被",
-      "困校园4",
-      "出租车被困校"
+      "俄军为何",
+      "不敢用车",
+      "俄军为何不敢"
     ],
     "platform": "toutiao",
     "url": "https://www.toutiao.com/item//",
     "timeline": [
       {
-        "time": "07:51",
+        "time": "14:42",
         "title": "事件发现",
         "desc": "今日头条 监测到该热点",
         "isKey": true
@@ -1518,34 +1518,34 @@
   },
   {
     "id": 39,
-    "title": "胡文讯成最年轻破300公斤女选手",
+    "title": "特朗普反对“台独”表态分量几何",
     "category": "社会",
     "source": "今日头条",
-    "publishTime": "2026-12-17 07:51:52",
-    "heat": 3084717,
+    "publishTime": "2026-12-17 14:42:39",
+    "heat": 2126550,
     "trend": "stable",
-    "sentiment": "neutral",
+    "sentiment": "negative",
     "riskLevel": "low",
     "isHot": false,
     "isNew": true,
     "excerpt": "",
     "keywords": [
-      "胡文讯成",
-      "最年轻破",
-      "胡文讯成最年"
+      "特朗普反",
+      "对“台独",
+      "特朗普反对“"
     ],
     "platform": "toutiao",
     "url": "https://www.toutiao.com/item//",
     "timeline": [
       {
-        "time": "07:51",
+        "time": "14:42",
         "title": "事件发现",
         "desc": "今日头条 监测到该热点",
         "isKey": true
       }
     ],
     "analysis": {
-      "sentiment": "neutral",
+      "sentiment": "negative",
       "sentimentScore": 0.65,
       "riskAssessment": "low",
       "trendPrediction": "待观察",
@@ -1558,11 +1558,11 @@
   },
   {
     "id": 40,
-    "title": "克宫：泽连斯基能来莫斯科就别网上聊",
-    "category": "社会",
+    "title": "特朗普感慨拼命盖楼不如芯片赚钱",
+    "category": "科技",
     "source": "今日头条",
-    "publishTime": "2026-12-17 07:51:52",
-    "heat": 2791168,
+    "publishTime": "2026-12-17 14:42:39",
+    "heat": 1924182,
     "trend": "stable",
     "sentiment": "neutral",
     "riskLevel": "low",
@@ -1570,15 +1570,15 @@
     "isNew": true,
     "excerpt": "",
     "keywords": [
-      "克宫：泽",
-      "连斯基能",
-      "克宫：泽连斯"
+      "特朗普感",
+      "慨拼命盖",
+      "特朗普感慨拼"
     ],
     "platform": "toutiao",
     "url": "https://www.toutiao.com/item//",
     "timeline": [
       {
-        "time": "07:51",
+        "time": "14:42",
         "title": "事件发现",
         "desc": "今日头条 监测到该热点",
         "isKey": true
@@ -1601,7 +1601,7 @@
     "title": "悲惨世界",
     "category": "社会",
     "source": "豆瓣电影",
-    "publishTime": "2026-12-17 07:51:52",
+    "publishTime": "2026-12-17 14:42:39",
     "heat": 80000,
     "trend": "stable",
     "sentiment": "negative",
@@ -1616,7 +1616,7 @@
     "url": "https://movie.douban.com/subject/36778103/",
     "timeline": [
       {
-        "time": "07:51",
+        "time": "14:42",
         "title": "事件发现",
         "desc": "豆瓣电影 监测到该热点",
         "isKey": true
@@ -1639,7 +1639,7 @@
     "title": "复仇者联盟4：终局之战",
     "category": "社会",
     "source": "豆瓣电影",
-    "publishTime": "2026-12-17 07:51:52",
+    "publishTime": "2026-12-17 14:42:39",
     "heat": 80000,
     "trend": "stable",
     "sentiment": "neutral",
@@ -1656,7 +1656,7 @@
     "url": "https://movie.douban.com/subject/26100958/",
     "timeline": [
       {
-        "time": "07:51",
+        "time": "14:42",
         "title": "事件发现",
         "desc": "豆瓣电影 监测到该热点",
         "isKey": true
@@ -1679,7 +1679,7 @@
     "title": "以他人之名",
     "category": "社会",
     "source": "豆瓣电影",
-    "publishTime": "2026-12-17 07:51:52",
+    "publishTime": "2026-12-17 14:42:39",
     "heat": 80000,
     "trend": "stable",
     "sentiment": "neutral",
@@ -1695,7 +1695,7 @@
     "url": "https://movie.douban.com/subject/37854570/",
     "timeline": [
       {
-        "time": "07:51",
+        "time": "14:42",
         "title": "事件发现",
         "desc": "豆瓣电影 监测到该热点",
         "isKey": true
@@ -1718,7 +1718,7 @@
     "title": "复仇者联盟3：无限战争",
     "category": "国际",
     "source": "豆瓣电影",
-    "publishTime": "2026-12-17 07:51:52",
+    "publishTime": "2026-12-17 14:42:39",
     "heat": 80000,
     "trend": "stable",
     "sentiment": "neutral",
@@ -1735,7 +1735,7 @@
     "url": "https://movie.douban.com/subject/24773958/",
     "timeline": [
       {
-        "time": "07:51",
+        "time": "14:42",
         "title": "事件发现",
         "desc": "豆瓣电影 监测到该热点",
         "isKey": true
@@ -1755,10 +1755,10 @@
   },
   {
     "id": 45,
-    "title": "复仇者联盟",
+    "title": "欢迎来龙餐馆",
     "category": "社会",
     "source": "豆瓣电影",
-    "publishTime": "2026-12-17 07:51:52",
+    "publishTime": "2026-12-17 14:42:39",
     "heat": 80000,
     "trend": "stable",
     "sentiment": "neutral",
@@ -1767,14 +1767,14 @@
     "isNew": true,
     "excerpt": "",
     "keywords": [
-      "复仇者联",
-      "复仇者联盟"
+      "欢迎来龙",
+      "欢迎来龙餐馆"
     ],
     "platform": "douban",
-    "url": "https://movie.douban.com/subject/1866479/",
+    "url": "https://movie.douban.com/subject/35811064/",
     "timeline": [
       {
-        "time": "07:51",
+        "time": "14:42",
         "title": "事件发现",
         "desc": "豆瓣电影 监测到该热点",
         "isKey": true
@@ -1797,7 +1797,7 @@
     "title": "泥面人",
     "category": "社会",
     "source": "豆瓣电影",
-    "publishTime": "2026-12-17 07:51:52",
+    "publishTime": "2026-12-17 14:42:39",
     "heat": 70000,
     "trend": "stable",
     "sentiment": "neutral",
@@ -1812,7 +1812,7 @@
     "url": "https://movie.douban.com/subject/37154591/",
     "timeline": [
       {
-        "time": "07:51",
+        "time": "14:42",
         "title": "事件发现",
         "desc": "豆瓣电影 监测到该热点",
         "isKey": true
@@ -1835,7 +1835,7 @@
     "title": "复仇者联盟5",
     "category": "社会",
     "source": "豆瓣电影",
-    "publishTime": "2026-12-17 07:51:52",
+    "publishTime": "2026-12-17 14:42:39",
     "heat": 60000,
     "trend": "stable",
     "sentiment": "neutral",
@@ -1851,7 +1851,7 @@
     "url": "https://movie.douban.com/subject/36011202/",
     "timeline": [
       {
-        "time": "07:51",
+        "time": "14:42",
         "title": "事件发现",
         "desc": "豆瓣电影 监测到该热点",
         "isKey": true
@@ -1871,10 +1871,10 @@
   },
   {
     "id": 48,
-    "title": "复仇者联盟6",
+    "title": "沙丘3",
     "category": "社会",
     "source": "豆瓣电影",
-    "publishTime": "2026-12-17 07:51:52",
+    "publishTime": "2026-12-17 14:42:39",
     "heat": 0,
     "trend": "stable",
     "sentiment": "neutral",
@@ -1883,14 +1883,13 @@
     "isNew": true,
     "excerpt": "",
     "keywords": [
-      "复仇者联",
-      "复仇者联盟6"
+      "沙丘3"
     ],
     "platform": "douban",
-    "url": "https://movie.douban.com/subject/36011203/",
+    "url": "https://movie.douban.com/subject/36787273/",
     "timeline": [
       {
-        "time": "07:51",
+        "time": "14:42",
         "title": "事件发现",
         "desc": "豆瓣电影 监测到该热点",
         "isKey": true
@@ -1910,10 +1909,10 @@
   },
   {
     "id": 49,
-    "title": "沙丘3",
+    "title": "复仇者联盟6",
     "category": "社会",
     "source": "豆瓣电影",
-    "publishTime": "2026-12-17 07:51:52",
+    "publishTime": "2026-12-17 14:42:39",
     "heat": 0,
     "trend": "stable",
     "sentiment": "neutral",
@@ -1922,13 +1921,14 @@
     "isNew": true,
     "excerpt": "",
     "keywords": [
-      "沙丘3"
+      "复仇者联",
+      "复仇者联盟6"
     ],
     "platform": "douban",
-    "url": "https://movie.douban.com/subject/36787273/",
+    "url": "https://movie.douban.com/subject/36011203/",
     "timeline": [
       {
-        "time": "07:51",
+        "time": "14:42",
         "title": "事件发现",
         "desc": "豆瓣电影 监测到该热点",
         "isKey": true
@@ -1948,10 +1948,10 @@
   },
   {
     "id": 50,
-    "title": "沙海之门",
+    "title": "偷偷藏不住",
     "category": "社会",
     "source": "豆瓣电影",
-    "publishTime": "2026-12-17 07:51:52",
+    "publishTime": "2026-12-17 14:42:39",
     "heat": 0,
     "trend": "stable",
     "sentiment": "neutral",
@@ -1960,13 +1960,14 @@
     "isNew": true,
     "excerpt": "",
     "keywords": [
-      "沙海之门"
+      "偷偷藏不",
+      "偷偷藏不住"
     ],
     "platform": "douban",
-    "url": "https://movie.douban.com/subject/35027383/",
+    "url": "https://movie.douban.com/subject/37452950/",
     "timeline": [
       {
-        "time": "07:51",
+        "time": "14:42",
         "title": "事件发现",
         "desc": "豆瓣电影 监测到该热点",
         "isKey": true
