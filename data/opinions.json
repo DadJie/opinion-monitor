@@ -1,11 +1,11 @@
 [
   {
     "id": 1,
-    "title": "直击美以重启伊朗战争最新进展",
-    "category": "国际",
+    "title": "伊朗革命卫队总司令通过伊媒发声",
+    "category": "社会",
     "source": "今日头条",
-    "publishTime": "2027-01-02 02:18:19",
-    "heat": 13513390,
+    "publishTime": "2027-01-02 10:56:45",
+    "heat": 50627474,
     "trend": "rising",
     "sentiment": "neutral",
     "riskLevel": "medium",
@@ -13,15 +13,15 @@
     "isNew": true,
     "excerpt": "",
     "keywords": [
-      "直击美以",
-      "重启伊朗",
-      "直击美以重启"
+      "伊朗革命",
+      "卫队总司",
+      "伊朗革命卫队"
     ],
     "platform": "toutiao",
     "url": "https://www.toutiao.com/item//",
     "timeline": [
       {
-        "time": "02:18",
+        "time": "10:56",
         "title": "事件发现",
         "desc": "今日头条 监测到该热点",
         "isKey": true
@@ -41,11 +41,11 @@
   },
   {
     "id": 2,
-    "title": "129万抗癌针纳入医保后降价超100万",
-    "category": "社会",
+    "title": "黑天鹅突袭全球市场",
+    "category": "财经",
     "source": "今日头条",
-    "publishTime": "2027-01-02 02:18:19",
-    "heat": 12227421,
+    "publishTime": "2027-01-02 10:56:45",
+    "heat": 45809633,
     "trend": "rising",
     "sentiment": "neutral",
     "riskLevel": "medium",
@@ -53,15 +53,15 @@
     "isNew": true,
     "excerpt": "",
     "keywords": [
-      "129万",
-      "抗癌针纳",
-      "129万抗癌"
+      "黑天鹅突",
+      "袭全球市",
+      "黑天鹅突袭全"
     ],
     "platform": "toutiao",
     "url": "https://www.toutiao.com/item//",
     "timeline": [
       {
-        "time": "02:18",
+        "time": "10:56",
         "title": "事件发现",
         "desc": "今日头条 监测到该热点",
         "isKey": true
@@ -81,29 +81,29 @@
   },
   {
     "id": 3,
-    "title": "军人家属证正式启用",
+    "title": "各地新年仪式感“溢出屏幕”",
     "category": "社会",
-    "source": "抖音热榜",
-    "publishTime": "2027-01-02 02:18:19",
-    "heat": 12128918,
+    "source": "今日头条",
+    "publishTime": "2027-01-02 10:56:45",
+    "heat": 41450270,
     "trend": "rising",
     "sentiment": "neutral",
     "riskLevel": "medium",
     "isHot": true,
     "isNew": true,
-    "excerpt": "军人家属证正式启用...",
+    "excerpt": "",
     "keywords": [
-      "军人家属",
-      "证正式启",
-      "军人家属证正"
+      "各地新年",
+      "仪式感“",
+      "各地新年仪式"
     ],
-    "platform": "douyin",
-    "url": "https://www.douyin.com/hot/2851272",
+    "platform": "toutiao",
+    "url": "https://www.toutiao.com/item//",
     "timeline": [
       {
-        "time": "02:18",
+        "time": "10:56",
         "title": "事件发现",
-        "desc": "抖音热榜 监测到该热点",
+        "desc": "今日头条 监测到该热点",
         "isKey": true
       }
     ],
@@ -121,29 +121,29 @@
   },
   {
     "id": 4,
-    "title": "交换新年旅行愿望清单",
+    "title": "挪威司机拒载中国游客撂话我说了算",
     "category": "社会",
-    "source": "抖音热榜",
-    "publishTime": "2027-01-02 02:18:19",
-    "heat": 12103468,
+    "source": "今日头条",
+    "publishTime": "2027-01-02 10:56:45",
+    "heat": 37505755,
     "trend": "rising",
     "sentiment": "neutral",
     "riskLevel": "medium",
     "isHot": true,
     "isNew": true,
-    "excerpt": "交换新年旅行愿望清单...",
+    "excerpt": "",
     "keywords": [
-      "交换新年",
-      "旅行愿望",
-      "交换新年旅行"
+      "挪威司机",
+      "拒载中国",
+      "挪威司机拒载"
     ],
-    "platform": "douyin",
-    "url": "https://www.douyin.com/hot/2851810",
+    "platform": "toutiao",
+    "url": "https://www.toutiao.com/item//",
     "timeline": [
       {
-        "time": "02:18",
+        "time": "10:56",
         "title": "事件发现",
-        "desc": "抖音热榜 监测到该热点",
+        "desc": "今日头条 监测到该热点",
         "isKey": true
       }
     ],
@@ -161,28 +161,29 @@
   },
   {
     "id": 5,
-    "title": "足迹2026",
-    "category": "社会",
-    "source": "抖音热榜",
-    "publishTime": "2027-01-02 02:18:19",
-    "heat": 11393851,
+    "title": "美媒：重启打击后美国传话伊朗勿报复",
+    "category": "国际",
+    "source": "今日头条",
+    "publishTime": "2027-01-02 10:56:45",
+    "heat": 33936611,
     "trend": "rising",
     "sentiment": "neutral",
     "riskLevel": "medium",
     "isHot": true,
     "isNew": true,
-    "excerpt": "足迹2026...",
+    "excerpt": "",
     "keywords": [
-      "足迹20",
-      "足迹2026"
+      "美媒：重",
+      "启打击后",
+      "美媒：重启打"
     ],
-    "platform": "douyin",
-    "url": "https://www.douyin.com/hot/2852609",
+    "platform": "toutiao",
+    "url": "https://www.toutiao.com/item//",
     "timeline": [
       {
-        "time": "02:18",
+        "time": "10:56",
         "title": "事件发现",
-        "desc": "抖音热榜 监测到该热点",
+        "desc": "今日头条 监测到该热点",
         "isKey": true
       }
     ],
@@ -200,29 +201,29 @@
   },
   {
     "id": 6,
-    "title": "以色列全境拉响警报",
+    "title": "王传福向经销商发放近10亿元红包",
     "category": "社会",
-    "source": "抖音热榜",
-    "publishTime": "2027-01-02 02:18:19",
-    "heat": 11130560,
+    "source": "今日头条",
+    "publishTime": "2027-01-02 10:56:45",
+    "heat": 30707115,
     "trend": "rising",
     "sentiment": "neutral",
     "riskLevel": "medium",
     "isHot": true,
     "isNew": true,
-    "excerpt": "以色列全境拉响警报...",
+    "excerpt": "",
     "keywords": [
-      "以色列全",
-      "境拉响警",
-      "以色列全境拉"
+      "王传福向",
+      "经销商发",
+      "王传福向经销"
     ],
-    "platform": "douyin",
-    "url": "https://www.douyin.com/hot/2853047",
+    "platform": "toutiao",
+    "url": "https://www.toutiao.com/item//",
     "timeline": [
       {
-        "time": "02:18",
+        "time": "10:56",
         "title": "事件发现",
-        "desc": "抖音热榜 监测到该热点",
+        "desc": "今日头条 监测到该热点",
         "isKey": true
       }
     ],
@@ -240,11 +241,11 @@
   },
   {
     "id": 7,
-    "title": "满怀热爱期许 追逐荣光梦想",
+    "title": "绫濑遥杰西结婚",
     "category": "社会",
     "source": "今日头条",
-    "publishTime": "2027-01-02 02:18:19",
-    "heat": 11063828,
+    "publishTime": "2027-01-02 10:56:45",
+    "heat": 27784947,
     "trend": "rising",
     "sentiment": "neutral",
     "riskLevel": "medium",
@@ -252,15 +253,14 @@
     "isNew": true,
     "excerpt": "",
     "keywords": [
-      "满怀热爱",
-      "期许 追",
-      "满怀热爱期许"
+      "绫濑遥杰",
+      "绫濑遥杰西结"
     ],
     "platform": "toutiao",
     "url": "https://www.toutiao.com/item//",
     "timeline": [
       {
-        "time": "02:18",
+        "time": "10:56",
         "title": "事件发现",
         "desc": "今日头条 监测到该热点",
         "isKey": true
@@ -280,34 +280,34 @@
   },
   {
     "id": 8,
-    "title": "2027去迎接应该你的更好的明天",
+    "title": "美以此次袭击为何想一窝端伊朗高官",
     "category": "社会",
-    "source": "抖音热榜",
-    "publishTime": "2027-01-02 02:18:19",
-    "heat": 10520181,
+    "source": "今日头条",
+    "publishTime": "2027-01-02 10:56:45",
+    "heat": 25140859,
     "trend": "rising",
-    "sentiment": "positive",
+    "sentiment": "neutral",
     "riskLevel": "medium",
     "isHot": true,
     "isNew": true,
-    "excerpt": "2027去迎接应该你的更好的明天...",
+    "excerpt": "",
     "keywords": [
-      "2027",
-      "去迎接应",
-      "2027去迎"
+      "美以此次",
+      "袭击为何",
+      "美以此次袭击"
     ],
-    "platform": "douyin",
-    "url": "https://www.douyin.com/hot/2852890",
+    "platform": "toutiao",
+    "url": "https://www.toutiao.com/item//",
     "timeline": [
       {
-        "time": "02:18",
+        "time": "10:56",
         "title": "事件发现",
-        "desc": "抖音热榜 监测到该热点",
+        "desc": "今日头条 监测到该热点",
         "isKey": true
       }
     ],
     "analysis": {
-      "sentiment": "positive",
+      "sentiment": "neutral",
       "sentimentScore": 0.65,
       "riskAssessment": "medium",
       "trendPrediction": "待观察",
@@ -320,29 +320,29 @@
   },
   {
     "id": 9,
-    "title": "伊朗多地传出爆炸声",
+    "title": "龙芯3B6600首次公开",
     "category": "社会",
-    "source": "抖音热榜",
-    "publishTime": "2027-01-02 02:18:19",
-    "heat": 10484917,
+    "source": "今日头条",
+    "publishTime": "2027-01-02 10:56:45",
+    "heat": 22748390,
     "trend": "rising",
     "sentiment": "neutral",
     "riskLevel": "medium",
     "isHot": true,
     "isNew": true,
-    "excerpt": "伊朗多地传出爆炸声...",
+    "excerpt": "",
     "keywords": [
-      "伊朗多地",
-      "传出爆炸",
-      "伊朗多地传出"
+      "龙芯3B",
+      "6600",
+      "龙芯3B66"
     ],
-    "platform": "douyin",
-    "url": "https://www.douyin.com/hot/2853130",
+    "platform": "toutiao",
+    "url": "https://www.toutiao.com/item//",
     "timeline": [
       {
-        "time": "02:18",
+        "time": "10:56",
         "title": "事件发现",
-        "desc": "抖音热榜 监测到该热点",
+        "desc": "今日头条 监测到该热点",
         "isKey": true
       }
     ],
@@ -360,11 +360,11 @@
   },
   {
     "id": 10,
-    "title": "以色列试图刺杀伊朗最高领袖",
+    "title": "女员工生娃每胎企业奖励6万",
     "category": "社会",
     "source": "今日头条",
-    "publishTime": "2027-01-02 02:18:19",
-    "heat": 10010966,
+    "publishTime": "2027-01-02 10:56:45",
+    "heat": 20583595,
     "trend": "rising",
     "sentiment": "neutral",
     "riskLevel": "medium",
@@ -372,15 +372,15 @@
     "isNew": true,
     "excerpt": "",
     "keywords": [
-      "以色列试",
-      "图刺杀伊",
-      "以色列试图刺"
+      "女员工生",
+      "娃每胎企",
+      "女员工生娃每"
     ],
     "platform": "toutiao",
     "url": "https://www.toutiao.com/item//",
     "timeline": [
       {
-        "time": "02:18",
+        "time": "10:56",
         "title": "事件发现",
         "desc": "今日头条 监测到该热点",
         "isKey": true
@@ -400,29 +400,29 @@
   },
   {
     "id": 11,
-    "title": "2027年的第一条祝福",
+    "title": "新年启新程 开篇先清朗",
     "category": "社会",
-    "source": "抖音热榜",
-    "publishTime": "2027-01-02 02:18:19",
-    "heat": 9339434,
+    "source": "今日头条",
+    "publishTime": "2027-01-02 10:56:45",
+    "heat": 18624807,
     "trend": "rising",
     "sentiment": "neutral",
     "riskLevel": "medium",
     "isHot": true,
     "isNew": true,
-    "excerpt": "2027年的第一条祝福...",
+    "excerpt": "",
     "keywords": [
-      "2027",
-      "年的第一",
-      "2027年的"
+      "新年启新",
+      "程 开篇",
+      "新年启新程 "
     ],
-    "platform": "douyin",
-    "url": "https://www.douyin.com/hot/2850209",
+    "platform": "toutiao",
+    "url": "https://www.toutiao.com/item//",
     "timeline": [
       {
-        "time": "02:18",
+        "time": "10:56",
         "title": "事件发现",
-        "desc": "抖音热榜 监测到该热点",
+        "desc": "今日头条 监测到该热点",
         "isKey": true
       }
     ],
@@ -440,34 +440,34 @@
   },
   {
     "id": 12,
-    "title": "2027向好吃的方向发展",
+    "title": "伊朗最高领袖社媒账号更新动态",
     "category": "社会",
-    "source": "抖音热榜",
-    "publishTime": "2027-01-02 02:18:19",
-    "heat": 9274052,
+    "source": "今日头条",
+    "publishTime": "2027-01-02 10:56:45",
+    "heat": 16852422,
     "trend": "rising",
-    "sentiment": "positive",
+    "sentiment": "neutral",
     "riskLevel": "medium",
     "isHot": true,
     "isNew": true,
-    "excerpt": "2027向好吃的方向发展...",
+    "excerpt": "",
     "keywords": [
-      "2027",
-      "向好吃的",
-      "2027向好"
+      "伊朗最高",
+      "领袖社媒",
+      "伊朗最高领袖"
     ],
-    "platform": "douyin",
-    "url": "https://www.douyin.com/hot/2851713",
+    "platform": "toutiao",
+    "url": "https://www.toutiao.com/item//",
     "timeline": [
       {
-        "time": "02:18",
+        "time": "10:56",
         "title": "事件发现",
-        "desc": "抖音热榜 监测到该热点",
+        "desc": "今日头条 监测到该热点",
         "isKey": true
       }
     ],
     "analysis": {
-      "sentiment": "positive",
+      "sentiment": "neutral",
       "sentimentScore": 0.65,
       "riskAssessment": "medium",
       "trendPrediction": "待观察",
@@ -480,11 +480,11 @@
   },
   {
     "id": 13,
-    "title": "国足终于不是养老院了",
+    "title": "南大碎尸案嫌疑人已招供？警方回应",
     "category": "社会",
     "source": "今日头条",
-    "publishTime": "2027-01-02 02:18:19",
-    "heat": 9058296,
+    "publishTime": "2027-01-02 10:56:45",
+    "heat": 15248702,
     "trend": "rising",
     "sentiment": "neutral",
     "riskLevel": "medium",
@@ -492,15 +492,15 @@
     "isNew": true,
     "excerpt": "",
     "keywords": [
-      "国足终于",
-      "不是养老",
-      "国足终于不是"
+      "南大碎尸",
+      "案嫌疑人",
+      "南大碎尸案嫌"
     ],
     "platform": "toutiao",
     "url": "https://www.toutiao.com/item//",
     "timeline": [
       {
-        "time": "02:18",
+        "time": "10:56",
         "title": "事件发现",
         "desc": "今日头条 监测到该热点",
         "isKey": true
@@ -520,34 +520,34 @@
   },
   {
     "id": 14,
-    "title": "恭喜你刷到我2027第一条抖音",
-    "category": "社会",
-    "source": "抖音热榜",
-    "publishTime": "2027-01-02 02:18:19",
-    "heat": 9016420,
+    "title": "伊朗第一副总统发表声明",
+    "category": "国际",
+    "source": "今日头条",
+    "publishTime": "2027-01-02 10:56:45",
+    "heat": 13797596,
     "trend": "rising",
-    "sentiment": "positive",
+    "sentiment": "neutral",
     "riskLevel": "medium",
     "isHot": true,
     "isNew": true,
-    "excerpt": "恭喜你刷到我2027第一条抖音...",
+    "excerpt": "",
     "keywords": [
-      "恭喜你刷",
-      "到我20",
-      "恭喜你刷到我"
+      "伊朗第一",
+      "副总统发",
+      "伊朗第一副总"
     ],
-    "platform": "douyin",
-    "url": "https://www.douyin.com/hot/2850231",
+    "platform": "toutiao",
+    "url": "https://www.toutiao.com/item//",
     "timeline": [
       {
-        "time": "02:18",
+        "time": "10:56",
         "title": "事件发现",
-        "desc": "抖音热榜 监测到该热点",
+        "desc": "今日头条 监测到该热点",
         "isKey": true
       }
     ],
     "analysis": {
-      "sentiment": "positive",
+      "sentiment": "neutral",
       "sentimentScore": 0.65,
       "riskAssessment": "medium",
       "trendPrediction": "待观察",
@@ -560,29 +560,29 @@
   },
   {
     "id": 15,
-    "title": "以色列试图刺杀伊朗最高领袖",
+    "title": "周鸿祎：英伟达在中国的垄断线被打破",
     "category": "社会",
-    "source": "抖音热榜",
-    "publishTime": "2027-01-02 02:18:19",
-    "heat": 8951130,
+    "source": "今日头条",
+    "publishTime": "2027-01-02 10:56:45",
+    "heat": 12484581,
     "trend": "rising",
     "sentiment": "neutral",
     "riskLevel": "medium",
     "isHot": true,
     "isNew": true,
-    "excerpt": "以色列试图刺杀伊朗最高领袖...",
+    "excerpt": "",
     "keywords": [
-      "以色列试",
-      "图刺杀伊",
-      "以色列试图刺"
+      "周鸿祎：",
+      "英伟达在",
+      "周鸿祎：英伟"
     ],
-    "platform": "douyin",
-    "url": "https://www.douyin.com/hot/2853104",
+    "platform": "toutiao",
+    "url": "https://www.toutiao.com/item//",
     "timeline": [
       {
-        "time": "02:18",
+        "time": "10:56",
         "title": "事件发现",
-        "desc": "抖音热榜 监测到该热点",
+        "desc": "今日头条 监测到该热点",
         "isKey": true
       }
     ],
@@ -600,27 +600,27 @@
   },
   {
     "id": 16,
-    "title": "伊朗称已向敌方发射导弹",
+    "title": "伊朗称摧毁以色列国防部建筑",
     "category": "社会",
     "source": "抖音热榜",
-    "publishTime": "2027-01-02 02:18:19",
-    "heat": 8931212,
+    "publishTime": "2027-01-02 10:56:45",
+    "heat": 12136500,
     "trend": "rising",
     "sentiment": "neutral",
     "riskLevel": "medium",
     "isHot": true,
     "isNew": true,
-    "excerpt": "伊朗称已向敌方发射导弹...",
+    "excerpt": "伊朗称摧毁以色列国防部建筑...",
     "keywords": [
-      "伊朗称已",
-      "向敌方发",
-      "伊朗称已向敌"
+      "伊朗称摧",
+      "毁以色列",
+      "伊朗称摧毁以"
     ],
     "platform": "douyin",
-    "url": "https://www.douyin.com/hot/2853111",
+    "url": "https://www.douyin.com/hot/2853586",
     "timeline": [
       {
-        "time": "02:18",
+        "time": "10:56",
         "title": "事件发现",
         "desc": "抖音热榜 监测到该热点",
         "isKey": true
@@ -640,26 +640,26 @@
   },
   {
     "id": 17,
-    "title": "写给你的新年信",
+    "title": "独行侠战胜火箭",
     "category": "社会",
     "source": "抖音热榜",
-    "publishTime": "2027-01-02 02:18:19",
-    "heat": 8490668,
+    "publishTime": "2027-01-02 10:56:45",
+    "heat": 11560216,
     "trend": "rising",
     "sentiment": "neutral",
     "riskLevel": "medium",
     "isHot": true,
     "isNew": true,
-    "excerpt": "写给你的新年信...",
+    "excerpt": "独行侠战胜火箭...",
     "keywords": [
-      "写给你的",
-      "写给你的新年"
+      "独行侠战",
+      "独行侠战胜火"
     ],
     "platform": "douyin",
-    "url": "https://www.douyin.com/hot/2850237",
+    "url": "https://www.douyin.com/hot/2853669",
     "timeline": [
       {
-        "time": "02:18",
+        "time": "10:56",
         "title": "事件发现",
         "desc": "抖音热榜 监测到该热点",
         "isKey": true
@@ -679,11 +679,90 @@
   },
   {
     "id": 18,
-    "title": "跨年晚会纯AI零真人",
+    "title": "大冬会火炬传递",
+    "category": "社会",
+    "source": "抖音热榜",
+    "publishTime": "2027-01-02 10:56:45",
+    "heat": 11452325,
+    "trend": "rising",
+    "sentiment": "neutral",
+    "riskLevel": "medium",
+    "isHot": true,
+    "isNew": true,
+    "excerpt": "大冬会火炬传递...",
+    "keywords": [
+      "大冬会火",
+      "大冬会火炬传"
+    ],
+    "platform": "douyin",
+    "url": "https://www.douyin.com/hot/2854066",
+    "timeline": [
+      {
+        "time": "10:56",
+        "title": "事件发现",
+        "desc": "抖音热榜 监测到该热点",
+        "isKey": true
+      }
+    ],
+    "analysis": {
+      "sentiment": "neutral",
+      "sentimentScore": 0.65,
+      "riskAssessment": "medium",
+      "trendPrediction": "待观察",
+      "keyPoints": [
+        "事件正在发展中",
+        "需持续关注官方通报",
+        "建议跟踪后续报道"
+      ]
+    }
+  },
+  {
+    "id": 19,
+    "title": "2027去迎接应该你的更好的明天",
+    "category": "社会",
+    "source": "抖音热榜",
+    "publishTime": "2027-01-02 10:56:45",
+    "heat": 11447312,
+    "trend": "rising",
+    "sentiment": "positive",
+    "riskLevel": "medium",
+    "isHot": true,
+    "isNew": true,
+    "excerpt": "2027去迎接应该你的更好的明天...",
+    "keywords": [
+      "2027",
+      "去迎接应",
+      "2027去迎"
+    ],
+    "platform": "douyin",
+    "url": "https://www.douyin.com/hot/2852890",
+    "timeline": [
+      {
+        "time": "10:56",
+        "title": "事件发现",
+        "desc": "抖音热榜 监测到该热点",
+        "isKey": true
+      }
+    ],
+    "analysis": {
+      "sentiment": "positive",
+      "sentimentScore": 0.65,
+      "riskAssessment": "medium",
+      "trendPrediction": "待观察",
+      "keyPoints": [
+        "事件正在发展中",
+        "需持续关注官方通报",
+        "建议跟踪后续报道"
+      ]
+    }
+  },
+  {
+    "id": 20,
+    "title": "美军“炸弹之母”威力有多大",
     "category": "社会",
     "source": "今日头条",
-    "publishTime": "2027-01-02 02:18:19",
-    "heat": 8196285,
+    "publishTime": "2027-01-02 10:56:45",
+    "heat": 11296516,
     "trend": "rising",
     "sentiment": "neutral",
     "riskLevel": "medium",
@@ -691,15 +770,15 @@
     "isNew": true,
     "excerpt": "",
     "keywords": [
-      "跨年晚会",
-      "纯AI零",
-      "跨年晚会纯A"
+      "美军“炸",
+      "弹之母”",
+      "美军“炸弹之"
     ],
     "platform": "toutiao",
     "url": "https://www.toutiao.com/item//",
     "timeline": [
       {
-        "time": "02:18",
+        "time": "10:56",
         "title": "事件发现",
         "desc": "今日头条 监测到该热点",
         "isKey": true
@@ -718,15 +797,335 @@
     }
   },
   {
-    "id": 19,
+    "id": 21,
+    "title": "王钰栋赴丹麦开启留洋之旅",
+    "category": "社会",
+    "source": "抖音热榜",
+    "publishTime": "2027-01-02 10:56:45",
+    "heat": 10821526,
+    "trend": "rising",
+    "sentiment": "neutral",
+    "riskLevel": "medium",
+    "isHot": true,
+    "isNew": true,
+    "excerpt": "王钰栋赴丹麦开启留洋之旅...",
+    "keywords": [
+      "王钰栋赴",
+      "丹麦开启",
+      "王钰栋赴丹麦"
+    ],
+    "platform": "douyin",
+    "url": "https://www.douyin.com/hot/2853521",
+    "timeline": [
+      {
+        "time": "10:56",
+        "title": "事件发现",
+        "desc": "抖音热榜 监测到该热点",
+        "isKey": true
+      }
+    ],
+    "analysis": {
+      "sentiment": "neutral",
+      "sentimentScore": 0.65,
+      "riskAssessment": "medium",
+      "trendPrediction": "待观察",
+      "keyPoints": [
+        "事件正在发展中",
+        "需持续关注官方通报",
+        "建议跟踪后续报道"
+      ]
+    }
+  },
+  {
+    "id": 22,
+    "title": "美国驻伊拉克使馆遭袭击",
+    "category": "国际",
+    "source": "抖音热榜",
+    "publishTime": "2027-01-02 10:56:45",
+    "heat": 10692106,
+    "trend": "rising",
+    "sentiment": "neutral",
+    "riskLevel": "medium",
+    "isHot": true,
+    "isNew": true,
+    "excerpt": "美国驻伊拉克使馆遭袭击...",
+    "keywords": [
+      "美国驻伊",
+      "拉克使馆",
+      "美国驻伊拉克"
+    ],
+    "platform": "douyin",
+    "url": "https://www.douyin.com/hot/2853941",
+    "timeline": [
+      {
+        "time": "10:56",
+        "title": "事件发现",
+        "desc": "抖音热榜 监测到该热点",
+        "isKey": true
+      }
+    ],
+    "analysis": {
+      "sentiment": "neutral",
+      "sentimentScore": 0.65,
+      "riskAssessment": "medium",
+      "trendPrediction": "待观察",
+      "keyPoints": [
+        "事件正在发展中",
+        "需持续关注官方通报",
+        "建议跟踪后续报道"
+      ]
+    }
+  },
+  {
+    "id": 23,
+    "title": "长期服用瑞舒伐他汀需牢记这7点",
+    "category": "社会",
+    "source": "今日头条",
+    "publishTime": "2027-01-02 10:56:45",
+    "heat": 10221510,
+    "trend": "rising",
+    "sentiment": "neutral",
+    "riskLevel": "medium",
+    "isHot": true,
+    "isNew": true,
+    "excerpt": "",
+    "keywords": [
+      "长期服用",
+      "瑞舒伐他",
+      "长期服用瑞舒"
+    ],
+    "platform": "toutiao",
+    "url": "https://www.toutiao.com/item//",
+    "timeline": [
+      {
+        "time": "10:56",
+        "title": "事件发现",
+        "desc": "今日头条 监测到该热点",
+        "isKey": true
+      }
+    ],
+    "analysis": {
+      "sentiment": "neutral",
+      "sentimentScore": 0.65,
+      "riskAssessment": "medium",
+      "trendPrediction": "待观察",
+      "keyPoints": [
+        "事件正在发展中",
+        "需持续关注官方通报",
+        "建议跟踪后续报道"
+      ]
+    }
+  },
+  {
+    "id": 24,
+    "title": "詹姆斯42岁生日后首战三双",
+    "category": "社会",
+    "source": "抖音热榜",
+    "publishTime": "2027-01-02 10:56:45",
+    "heat": 9399118,
+    "trend": "rising",
+    "sentiment": "neutral",
+    "riskLevel": "medium",
+    "isHot": true,
+    "isNew": true,
+    "excerpt": "詹姆斯42岁生日后首战三双...",
+    "keywords": [
+      "詹姆斯4",
+      "2岁生日",
+      "詹姆斯42岁"
+    ],
+    "platform": "douyin",
+    "url": "https://www.douyin.com/hot/2853602",
+    "timeline": [
+      {
+        "time": "10:56",
+        "title": "事件发现",
+        "desc": "抖音热榜 监测到该热点",
+        "isKey": true
+      }
+    ],
+    "analysis": {
+      "sentiment": "neutral",
+      "sentimentScore": 0.65,
+      "riskAssessment": "medium",
+      "trendPrediction": "待观察",
+      "keyPoints": [
+        "事件正在发展中",
+        "需持续关注官方通报",
+        "建议跟踪后续报道"
+      ]
+    }
+  },
+  {
+    "id": 25,
+    "title": "直击伊朗遭空袭现场",
+    "category": "社会",
+    "source": "抖音热榜",
+    "publishTime": "2027-01-02 10:56:45",
+    "heat": 9323899,
+    "trend": "rising",
+    "sentiment": "neutral",
+    "riskLevel": "medium",
+    "isHot": true,
+    "isNew": true,
+    "excerpt": "直击伊朗遭空袭现场...",
+    "keywords": [
+      "直击伊朗",
+      "遭空袭现",
+      "直击伊朗遭空"
+    ],
+    "platform": "douyin",
+    "url": "https://www.douyin.com/hot/2853431",
+    "timeline": [
+      {
+        "time": "10:56",
+        "title": "事件发现",
+        "desc": "抖音热榜 监测到该热点",
+        "isKey": true
+      }
+    ],
+    "analysis": {
+      "sentiment": "neutral",
+      "sentimentScore": 0.65,
+      "riskAssessment": "medium",
+      "trendPrediction": "待观察",
+      "keyPoints": [
+        "事件正在发展中",
+        "需持续关注官方通报",
+        "建议跟踪后续报道"
+      ]
+    }
+  },
+  {
+    "id": 26,
+    "title": "我的年度关键词是秒开仙人",
+    "category": "社会",
+    "source": "抖音热榜",
+    "publishTime": "2027-01-02 10:56:45",
+    "heat": 9305033,
+    "trend": "rising",
+    "sentiment": "neutral",
+    "riskLevel": "medium",
+    "isHot": true,
+    "isNew": true,
+    "excerpt": "我的年度关键词是秒开仙人...",
+    "keywords": [
+      "我的年度",
+      "关键词是",
+      "我的年度关键"
+    ],
+    "platform": "douyin",
+    "url": "https://www.douyin.com/hot/2850221",
+    "timeline": [
+      {
+        "time": "10:56",
+        "title": "事件发现",
+        "desc": "抖音热榜 监测到该热点",
+        "isKey": true
+      }
+    ],
+    "analysis": {
+      "sentiment": "neutral",
+      "sentimentScore": 0.65,
+      "riskAssessment": "medium",
+      "trendPrediction": "待观察",
+      "keyPoints": [
+        "事件正在发展中",
+        "需持续关注官方通报",
+        "建议跟踪后续报道"
+      ]
+    }
+  },
+  {
+    "id": 27,
+    "title": "周小闹回应紫薯精系列何时完结",
+    "category": "社会",
+    "source": "抖音热榜",
+    "publishTime": "2027-01-02 10:56:45",
+    "heat": 9277219,
+    "trend": "rising",
+    "sentiment": "neutral",
+    "riskLevel": "medium",
+    "isHot": true,
+    "isNew": true,
+    "excerpt": "周小闹回应紫薯精系列何时完结...",
+    "keywords": [
+      "周小闹回",
+      "应紫薯精",
+      "周小闹回应紫"
+    ],
+    "platform": "douyin",
+    "url": "https://www.douyin.com/hot/2854283",
+    "timeline": [
+      {
+        "time": "10:56",
+        "title": "事件发现",
+        "desc": "抖音热榜 监测到该热点",
+        "isKey": true
+      }
+    ],
+    "analysis": {
+      "sentiment": "neutral",
+      "sentimentScore": 0.65,
+      "riskAssessment": "medium",
+      "trendPrediction": "待观察",
+      "keyPoints": [
+        "事件正在发展中",
+        "需持续关注官方通报",
+        "建议跟踪后续报道"
+      ]
+    }
+  },
+  {
+    "id": 28,
+    "title": "D社曝朴宝英孔明恋爱",
+    "category": "社会",
+    "source": "今日头条",
+    "publishTime": "2027-01-02 10:56:45",
+    "heat": 9248805,
+    "trend": "rising",
+    "sentiment": "neutral",
+    "riskLevel": "medium",
+    "isHot": true,
+    "isNew": true,
+    "excerpt": "",
+    "keywords": [
+      "D社曝朴",
+      "宝英孔明",
+      "D社曝朴宝英"
+    ],
+    "platform": "toutiao",
+    "url": "https://www.toutiao.com/item//",
+    "timeline": [
+      {
+        "time": "10:56",
+        "title": "事件发现",
+        "desc": "今日头条 监测到该热点",
+        "isKey": true
+      }
+    ],
+    "analysis": {
+      "sentiment": "neutral",
+      "sentimentScore": 0.65,
+      "riskAssessment": "medium",
+      "trendPrediction": "待观察",
+      "keyPoints": [
+        "事件正在发展中",
+        "需持续关注官方通报",
+        "建议跟踪后续报道"
+      ]
+    }
+  },
+  {
+    "id": 29,
     "title": "新年启新程 开篇先清朗",
     "category": "社会",
     "source": "抖音热榜",
-    "publishTime": "2027-01-02 02:18:19",
-    "heat": 7832063,
-    "trend": "stable",
+    "publishTime": "2027-01-02 10:56:45",
+    "heat": 9109700,
+    "trend": "rising",
     "sentiment": "neutral",
-    "riskLevel": "low",
+    "riskLevel": "medium",
     "isHot": true,
     "isNew": true,
     "excerpt": "新年启新程 开篇先清朗...",
@@ -739,7 +1138,7 @@
     "url": "https://www.douyin.com/hot/2850477",
     "timeline": [
       {
-        "time": "02:18",
+        "time": "10:56",
         "title": "事件发现",
         "desc": "抖音热榜 监测到该热点",
         "isKey": true
@@ -748,7 +1147,7 @@
     "analysis": {
       "sentiment": "neutral",
       "sentimentScore": 0.65,
-      "riskAssessment": "low",
+      "riskAssessment": "medium",
       "trendPrediction": "待观察",
       "keyPoints": [
         "事件正在发展中",
@@ -758,28 +1157,28 @@
     }
   },
   {
-    "id": 20,
-    "title": "利雅得胜利0:1不敌利雅得新月",
+    "id": 30,
+    "title": "美顺与长生一家人互相兜底",
     "category": "社会",
     "source": "抖音热榜",
-    "publishTime": "2027-01-02 02:18:19",
-    "heat": 7772509,
-    "trend": "stable",
+    "publishTime": "2027-01-02 10:56:45",
+    "heat": 9091215,
+    "trend": "rising",
     "sentiment": "neutral",
-    "riskLevel": "low",
+    "riskLevel": "medium",
     "isHot": true,
     "isNew": true,
-    "excerpt": "利雅得胜利0:1不敌利雅得新月...",
+    "excerpt": "美顺与长生一家人互相兜底...",
     "keywords": [
-      "利雅得胜",
-      "利0:1",
-      "利雅得胜利0"
+      "美顺与长",
+      "生一家人",
+      "美顺与长生一"
     ],
     "platform": "douyin",
-    "url": "https://www.douyin.com/hot/2853267",
+    "url": "https://www.douyin.com/hot/2854353",
     "timeline": [
       {
-        "time": "02:18",
+        "time": "10:56",
         "title": "事件发现",
         "desc": "抖音热榜 监测到该热点",
         "isKey": true
@@ -788,7 +1187,7 @@
     "analysis": {
       "sentiment": "neutral",
       "sentimentScore": 0.65,
-      "riskAssessment": "low",
+      "riskAssessment": "medium",
       "trendPrediction": "待观察",
       "keyPoints": [
         "事件正在发展中",
@@ -798,37 +1197,37 @@
     }
   },
   {
-    "id": 21,
-    "title": "安徽卫视跨年全员AI",
+    "id": 31,
+    "title": "以色列认为穆杰塔巴已身亡",
     "category": "社会",
     "source": "抖音热榜",
-    "publishTime": "2027-01-02 02:18:19",
-    "heat": 7759470,
-    "trend": "stable",
-    "sentiment": "neutral",
-    "riskLevel": "low",
+    "publishTime": "2027-01-02 10:56:45",
+    "heat": 8715883,
+    "trend": "rising",
+    "sentiment": "negative",
+    "riskLevel": "medium",
     "isHot": true,
     "isNew": true,
-    "excerpt": "安徽卫视跨年全员AI...",
+    "excerpt": "以色列认为穆杰塔巴已身亡...",
     "keywords": [
-      "安徽卫视",
-      "跨年全员",
-      "安徽卫视跨年"
+      "以色列认",
+      "为穆杰塔",
+      "以色列认为穆"
     ],
     "platform": "douyin",
-    "url": "https://www.douyin.com/hot/2852486",
+    "url": "https://www.douyin.com/hot/2853514",
     "timeline": [
       {
-        "time": "02:18",
+        "time": "10:56",
         "title": "事件发现",
         "desc": "抖音热榜 监测到该热点",
         "isKey": true
       }
     ],
     "analysis": {
-      "sentiment": "neutral",
+      "sentiment": "negative",
       "sentimentScore": 0.65,
-      "riskAssessment": "low",
+      "riskAssessment": "medium",
       "trendPrediction": "待观察",
       "keyPoints": [
         "事件正在发展中",
@@ -838,135 +1237,15 @@
     }
   },
   {
-    "id": 22,
-    "title": "美国对伊朗发动大规模空袭",
-    "category": "国际",
-    "source": "抖音热榜",
-    "publishTime": "2027-01-02 02:18:19",
-    "heat": 7758681,
-    "trend": "stable",
-    "sentiment": "neutral",
-    "riskLevel": "low",
-    "isHot": true,
-    "isNew": true,
-    "excerpt": "美国对伊朗发动大规模空袭...",
-    "keywords": [
-      "美国对伊",
-      "朗发动大",
-      "美国对伊朗发"
-    ],
-    "platform": "douyin",
-    "url": "https://www.douyin.com/hot/2853009",
-    "timeline": [
-      {
-        "time": "02:18",
-        "title": "事件发现",
-        "desc": "抖音热榜 监测到该热点",
-        "isKey": true
-      }
-    ],
-    "analysis": {
-      "sentiment": "neutral",
-      "sentimentScore": 0.65,
-      "riskAssessment": "low",
-      "trendPrediction": "待观察",
-      "keyPoints": [
-        "事件正在发展中",
-        "需持续关注官方通报",
-        "建议跟踪后续报道"
-      ]
-    }
-  },
-  {
-    "id": 23,
-    "title": "我们生活在南京挺好看的",
-    "category": "社会",
-    "source": "抖音热榜",
-    "publishTime": "2027-01-02 02:18:19",
-    "heat": 7756935,
-    "trend": "stable",
-    "sentiment": "positive",
-    "riskLevel": "low",
-    "isHot": true,
-    "isNew": true,
-    "excerpt": "我们生活在南京挺好看的...",
-    "keywords": [
-      "我们生活",
-      "在南京挺",
-      "我们生活在南"
-    ],
-    "platform": "douyin",
-    "url": "https://www.douyin.com/hot/2852048",
-    "timeline": [
-      {
-        "time": "02:18",
-        "title": "事件发现",
-        "desc": "抖音热榜 监测到该热点",
-        "isKey": true
-      }
-    ],
-    "analysis": {
-      "sentiment": "positive",
-      "sentimentScore": 0.65,
-      "riskAssessment": "low",
-      "trendPrediction": "待观察",
-      "keyPoints": [
-        "事件正在发展中",
-        "需持续关注官方通报",
-        "建议跟踪后续报道"
-      ]
-    }
-  },
-  {
-    "id": 24,
-    "title": "张泉灵对话天蚕土豆",
-    "category": "社会",
-    "source": "抖音热榜",
-    "publishTime": "2027-01-02 02:18:19",
-    "heat": 7755320,
-    "trend": "stable",
-    "sentiment": "neutral",
-    "riskLevel": "low",
-    "isHot": true,
-    "isNew": true,
-    "excerpt": "张泉灵对话天蚕土豆...",
-    "keywords": [
-      "张泉灵对",
-      "话天蚕土",
-      "张泉灵对话天"
-    ],
-    "platform": "douyin",
-    "url": "https://www.douyin.com/hot/2851976",
-    "timeline": [
-      {
-        "time": "02:18",
-        "title": "事件发现",
-        "desc": "抖音热榜 监测到该热点",
-        "isKey": true
-      }
-    ],
-    "analysis": {
-      "sentiment": "neutral",
-      "sentimentScore": 0.65,
-      "riskAssessment": "low",
-      "trendPrediction": "待观察",
-      "keyPoints": [
-        "事件正在发展中",
-        "需持续关注官方通报",
-        "建议跟踪后续报道"
-      ]
-    }
-  },
-  {
-    "id": 25,
+    "id": 32,
     "title": "新年给大家跳一个Good News",
     "category": "社会",
     "source": "抖音热榜",
-    "publishTime": "2027-01-02 02:18:19",
-    "heat": 7752296,
-    "trend": "stable",
+    "publishTime": "2027-01-02 10:56:45",
+    "heat": 8706572,
+    "trend": "rising",
     "sentiment": "neutral",
-    "riskLevel": "low",
+    "riskLevel": "medium",
     "isHot": true,
     "isNew": true,
     "excerpt": "新年给大家跳一个Good News...",
@@ -979,7 +1258,7 @@
     "url": "https://www.douyin.com/hot/2851895",
     "timeline": [
       {
-        "time": "02:18",
+        "time": "10:56",
         "title": "事件发现",
         "desc": "抖音热榜 监测到该热点",
         "isKey": true
@@ -988,287 +1267,7 @@
     "analysis": {
       "sentiment": "neutral",
       "sentimentScore": 0.65,
-      "riskAssessment": "low",
-      "trendPrediction": "待观察",
-      "keyPoints": [
-        "事件正在发展中",
-        "需持续关注官方通报",
-        "建议跟踪后续报道"
-      ]
-    }
-  },
-  {
-    "id": 26,
-    "title": "全员进入紧身牛仔裤时代",
-    "category": "社会",
-    "source": "抖音热榜",
-    "publishTime": "2027-01-02 02:18:19",
-    "heat": 7745789,
-    "trend": "stable",
-    "sentiment": "neutral",
-    "riskLevel": "low",
-    "isHot": true,
-    "isNew": true,
-    "excerpt": "全员进入紧身牛仔裤时代...",
-    "keywords": [
-      "全员进入",
-      "紧身牛仔",
-      "全员进入紧身"
-    ],
-    "platform": "douyin",
-    "url": "https://www.douyin.com/hot/2850959",
-    "timeline": [
-      {
-        "time": "02:18",
-        "title": "事件发现",
-        "desc": "抖音热榜 监测到该热点",
-        "isKey": true
-      }
-    ],
-    "analysis": {
-      "sentiment": "neutral",
-      "sentimentScore": 0.65,
-      "riskAssessment": "low",
-      "trendPrediction": "待观察",
-      "keyPoints": [
-        "事件正在发展中",
-        "需持续关注官方通报",
-        "建议跟踪后续报道"
-      ]
-    }
-  },
-  {
-    "id": 27,
-    "title": "美官员：对伊新一轮打击将持续数天",
-    "category": "社会",
-    "source": "今日头条",
-    "publishTime": "2027-01-02 02:18:19",
-    "heat": 7416306,
-    "trend": "stable",
-    "sentiment": "neutral",
-    "riskLevel": "low",
-    "isHot": true,
-    "isNew": true,
-    "excerpt": "",
-    "keywords": [
-      "美官员：",
-      "对伊新一",
-      "美官员：对伊"
-    ],
-    "platform": "toutiao",
-    "url": "https://www.toutiao.com/item//",
-    "timeline": [
-      {
-        "time": "02:18",
-        "title": "事件发现",
-        "desc": "今日头条 监测到该热点",
-        "isKey": true
-      }
-    ],
-    "analysis": {
-      "sentiment": "neutral",
-      "sentimentScore": 0.65,
-      "riskAssessment": "low",
-      "trendPrediction": "待观察",
-      "keyPoints": [
-        "事件正在发展中",
-        "需持续关注官方通报",
-        "建议跟踪后续报道"
-      ]
-    }
-  },
-  {
-    "id": 28,
-    "title": "中国大使点明美企图重演洗衣粉事件",
-    "category": "社会",
-    "source": "今日头条",
-    "publishTime": "2027-01-02 02:18:19",
-    "heat": 6710551,
-    "trend": "stable",
-    "sentiment": "neutral",
-    "riskLevel": "low",
-    "isHot": true,
-    "isNew": true,
-    "excerpt": "",
-    "keywords": [
-      "中国大使",
-      "点明美企",
-      "中国大使点明"
-    ],
-    "platform": "toutiao",
-    "url": "https://www.toutiao.com/item//",
-    "timeline": [
-      {
-        "time": "02:18",
-        "title": "事件发现",
-        "desc": "今日头条 监测到该热点",
-        "isKey": true
-      }
-    ],
-    "analysis": {
-      "sentiment": "neutral",
-      "sentimentScore": 0.65,
-      "riskAssessment": "low",
-      "trendPrediction": "待观察",
-      "keyPoints": [
-        "事件正在发展中",
-        "需持续关注官方通报",
-        "建议跟踪后续报道"
-      ]
-    }
-  },
-  {
-    "id": 29,
-    "title": "李在明承诺尽快拿回战时指挥权",
-    "category": "社会",
-    "source": "今日头条",
-    "publishTime": "2027-01-02 02:18:19",
-    "heat": 6071957,
-    "trend": "stable",
-    "sentiment": "neutral",
-    "riskLevel": "low",
-    "isHot": true,
-    "isNew": true,
-    "excerpt": "",
-    "keywords": [
-      "李在明承",
-      "诺尽快拿",
-      "李在明承诺尽"
-    ],
-    "platform": "toutiao",
-    "url": "https://www.toutiao.com/item//",
-    "timeline": [
-      {
-        "time": "02:18",
-        "title": "事件发现",
-        "desc": "今日头条 监测到该热点",
-        "isKey": true
-      }
-    ],
-    "analysis": {
-      "sentiment": "neutral",
-      "sentimentScore": 0.65,
-      "riskAssessment": "low",
-      "trendPrediction": "待观察",
-      "keyPoints": [
-        "事件正在发展中",
-        "需持续关注官方通报",
-        "建议跟踪后续报道"
-      ]
-    }
-  },
-  {
-    "id": 30,
-    "title": "伊朗称侵略者必将承担严重后果",
-    "category": "社会",
-    "source": "今日头条",
-    "publishTime": "2027-01-02 02:18:19",
-    "heat": 5494134,
-    "trend": "stable",
-    "sentiment": "neutral",
-    "riskLevel": "low",
-    "isHot": true,
-    "isNew": true,
-    "excerpt": "",
-    "keywords": [
-      "伊朗称侵",
-      "略者必将",
-      "伊朗称侵略者"
-    ],
-    "platform": "toutiao",
-    "url": "https://www.toutiao.com/item//",
-    "timeline": [
-      {
-        "time": "02:18",
-        "title": "事件发现",
-        "desc": "今日头条 监测到该热点",
-        "isKey": true
-      }
-    ],
-    "analysis": {
-      "sentiment": "neutral",
-      "sentimentScore": 0.65,
-      "riskAssessment": "low",
-      "trendPrediction": "待观察",
-      "keyPoints": [
-        "事件正在发展中",
-        "需持续关注官方通报",
-        "建议跟踪后续报道"
-      ]
-    }
-  },
-  {
-    "id": 31,
-    "title": "新年启新程 开篇先清朗",
-    "category": "社会",
-    "source": "今日头条",
-    "publishTime": "2027-01-02 02:18:19",
-    "heat": 4971298,
-    "trend": "stable",
-    "sentiment": "neutral",
-    "riskLevel": "low",
-    "isHot": false,
-    "isNew": true,
-    "excerpt": "",
-    "keywords": [
-      "新年启新",
-      "程 开篇",
-      "新年启新程 "
-    ],
-    "platform": "toutiao",
-    "url": "https://www.toutiao.com/item//",
-    "timeline": [
-      {
-        "time": "02:18",
-        "title": "事件发现",
-        "desc": "今日头条 监测到该热点",
-        "isKey": true
-      }
-    ],
-    "analysis": {
-      "sentiment": "neutral",
-      "sentimentScore": 0.65,
-      "riskAssessment": "low",
-      "trendPrediction": "待观察",
-      "keyPoints": [
-        "事件正在发展中",
-        "需持续关注官方通报",
-        "建议跟踪后续报道"
-      ]
-    }
-  },
-  {
-    "id": 32,
-    "title": "沈腾贾玲把岳云鹏的发际线泼出黑汤",
-    "category": "社会",
-    "source": "今日头条",
-    "publishTime": "2027-01-02 02:18:19",
-    "heat": 4498217,
-    "trend": "stable",
-    "sentiment": "neutral",
-    "riskLevel": "low",
-    "isHot": false,
-    "isNew": true,
-    "excerpt": "",
-    "keywords": [
-      "沈腾贾玲",
-      "把岳云鹏",
-      "沈腾贾玲把岳"
-    ],
-    "platform": "toutiao",
-    "url": "https://www.toutiao.com/item//",
-    "timeline": [
-      {
-        "time": "02:18",
-        "title": "事件发现",
-        "desc": "今日头条 监测到该热点",
-        "isKey": true
-      }
-    ],
-    "analysis": {
-      "sentiment": "neutral",
-      "sentimentScore": 0.65,
-      "riskAssessment": "low",
+      "riskAssessment": "medium",
       "trendPrediction": "待观察",
       "keyPoints": [
         "事件正在发展中",
@@ -1279,36 +1278,36 @@
   },
   {
     "id": 33,
-    "title": "伊朗最高领袖地堡遭袭",
+    "title": "复仇者联盟5高清原片遭泄露",
     "category": "社会",
-    "source": "今日头条",
-    "publishTime": "2027-01-02 02:18:19",
-    "heat": 4070155,
-    "trend": "stable",
+    "source": "抖音热榜",
+    "publishTime": "2027-01-02 10:56:45",
+    "heat": 8624327,
+    "trend": "rising",
     "sentiment": "neutral",
-    "riskLevel": "low",
-    "isHot": false,
+    "riskLevel": "medium",
+    "isHot": true,
     "isNew": true,
-    "excerpt": "",
+    "excerpt": "复仇者联盟5高清原片遭泄露...",
     "keywords": [
-      "伊朗最高",
-      "领袖地堡",
-      "伊朗最高领袖"
+      "复仇者联",
+      "盟5高清",
+      "复仇者联盟5"
     ],
-    "platform": "toutiao",
-    "url": "https://www.toutiao.com/item//",
+    "platform": "douyin",
+    "url": "https://www.douyin.com/hot/2853435",
     "timeline": [
       {
-        "time": "02:18",
+        "time": "10:56",
         "title": "事件发现",
-        "desc": "今日头条 监测到该热点",
+        "desc": "抖音热榜 监测到该热点",
         "isKey": true
       }
     ],
     "analysis": {
       "sentiment": "neutral",
       "sentimentScore": 0.65,
-      "riskAssessment": "low",
+      "riskAssessment": "medium",
       "trendPrediction": "待观察",
       "keyPoints": [
         "事件正在发展中",
@@ -1319,36 +1318,36 @@
   },
   {
     "id": 34,
-    "title": "贾玲自曝忘回刘德华微信",
+    "title": "火旺李志请神嘞名场面",
     "category": "社会",
-    "source": "今日头条",
-    "publishTime": "2027-01-02 02:18:19",
-    "heat": 3682828,
-    "trend": "stable",
+    "source": "抖音热榜",
+    "publishTime": "2027-01-02 10:56:45",
+    "heat": 8529676,
+    "trend": "rising",
     "sentiment": "neutral",
-    "riskLevel": "low",
-    "isHot": false,
+    "riskLevel": "medium",
+    "isHot": true,
     "isNew": true,
-    "excerpt": "",
+    "excerpt": "火旺李志请神嘞名场面...",
     "keywords": [
-      "贾玲自曝",
-      "忘回刘德",
-      "贾玲自曝忘回"
+      "火旺李志",
+      "请神嘞名",
+      "火旺李志请神"
     ],
-    "platform": "toutiao",
-    "url": "https://www.toutiao.com/item//",
+    "platform": "douyin",
+    "url": "https://www.douyin.com/hot/2852683",
     "timeline": [
       {
-        "time": "02:18",
+        "time": "10:56",
         "title": "事件发现",
-        "desc": "今日头条 监测到该热点",
+        "desc": "抖音热榜 监测到该热点",
         "isKey": true
       }
     ],
     "analysis": {
       "sentiment": "neutral",
       "sentimentScore": 0.65,
-      "riskAssessment": "low",
+      "riskAssessment": "medium",
       "trendPrediction": "待观察",
       "keyPoints": [
         "事件正在发展中",
@@ -1359,36 +1358,36 @@
   },
   {
     "id": 35,
-    "title": "邓超回应“舞台疯了”",
+    "title": "一夜过去伊朗局势怎么样",
     "category": "社会",
-    "source": "今日头条",
-    "publishTime": "2027-01-02 02:18:19",
-    "heat": 3332361,
-    "trend": "stable",
+    "source": "抖音热榜",
+    "publishTime": "2027-01-02 10:56:45",
+    "heat": 8457369,
+    "trend": "rising",
     "sentiment": "neutral",
-    "riskLevel": "low",
-    "isHot": false,
+    "riskLevel": "medium",
+    "isHot": true,
     "isNew": true,
-    "excerpt": "",
+    "excerpt": "一夜过去伊朗局势怎么样...",
     "keywords": [
-      "邓超回应",
-      "“舞台疯",
-      "邓超回应“舞"
+      "一夜过去",
+      "伊朗局势",
+      "一夜过去伊朗"
     ],
-    "platform": "toutiao",
-    "url": "https://www.toutiao.com/item//",
+    "platform": "douyin",
+    "url": "https://www.douyin.com/hot/2853822",
     "timeline": [
       {
-        "time": "02:18",
+        "time": "10:56",
         "title": "事件发现",
-        "desc": "今日头条 监测到该热点",
+        "desc": "抖音热榜 监测到该热点",
         "isKey": true
       }
     ],
     "analysis": {
       "sentiment": "neutral",
       "sentimentScore": 0.65,
-      "riskAssessment": "low",
+      "riskAssessment": "medium",
       "trendPrediction": "待观察",
       "keyPoints": [
         "事件正在发展中",
@@ -1399,27 +1398,27 @@
   },
   {
     "id": 36,
-    "title": "特朗普下令对伊朗发动大规模空袭",
+    "title": "伊朗议长称将对敌人实施毁灭性打击",
     "category": "社会",
     "source": "今日头条",
-    "publishTime": "2027-01-02 02:18:19",
-    "heat": 3015245,
-    "trend": "stable",
+    "publishTime": "2027-01-02 10:56:45",
+    "heat": 8368665,
+    "trend": "rising",
     "sentiment": "neutral",
-    "riskLevel": "low",
-    "isHot": false,
+    "riskLevel": "medium",
+    "isHot": true,
     "isNew": true,
     "excerpt": "",
     "keywords": [
-      "特朗普下",
-      "令对伊朗",
-      "特朗普下令对"
+      "伊朗议长",
+      "称将对敌",
+      "伊朗议长称将"
     ],
     "platform": "toutiao",
     "url": "https://www.toutiao.com/item//",
     "timeline": [
       {
-        "time": "02:18",
+        "time": "10:56",
         "title": "事件发现",
         "desc": "今日头条 监测到该热点",
         "isKey": true
@@ -1428,7 +1427,7 @@
     "analysis": {
       "sentiment": "neutral",
       "sentimentScore": 0.65,
-      "riskAssessment": "low",
+      "riskAssessment": "medium",
       "trendPrediction": "待观察",
       "keyPoints": [
         "事件正在发展中",
@@ -1439,36 +1438,36 @@
   },
   {
     "id": 37,
-    "title": "不倒翁小姐姐50万年薪入职新景区",
+    "title": "美军对伊朗使用“炸弹之母”",
     "category": "社会",
-    "source": "今日头条",
-    "publishTime": "2027-01-02 02:18:19",
-    "heat": 2728306,
-    "trend": "stable",
+    "source": "抖音热榜",
+    "publishTime": "2027-01-02 10:56:45",
+    "heat": 8347492,
+    "trend": "rising",
     "sentiment": "neutral",
-    "riskLevel": "low",
-    "isHot": false,
+    "riskLevel": "medium",
+    "isHot": true,
     "isNew": true,
-    "excerpt": "",
+    "excerpt": "美军对伊朗使用“炸弹之母”...",
     "keywords": [
-      "不倒翁小",
-      "姐姐50",
-      "不倒翁小姐姐"
+      "美军对伊",
+      "朗使用“",
+      "美军对伊朗使"
     ],
-    "platform": "toutiao",
-    "url": "https://www.toutiao.com/item//",
+    "platform": "douyin",
+    "url": "https://www.douyin.com/hot/2853337",
     "timeline": [
       {
-        "time": "02:18",
+        "time": "10:56",
         "title": "事件发现",
-        "desc": "今日头条 监测到该热点",
+        "desc": "抖音热榜 监测到该热点",
         "isKey": true
       }
     ],
     "analysis": {
       "sentiment": "neutral",
       "sentimentScore": 0.65,
-      "riskAssessment": "low",
+      "riskAssessment": "medium",
       "trendPrediction": "待观察",
       "keyPoints": [
         "事件正在发展中",
@@ -1479,36 +1478,36 @@
   },
   {
     "id": 38,
-    "title": "美民主党领袖称将全力制约特朗普",
+    "title": "伊朗最高领袖的地堡遭袭",
     "category": "社会",
-    "source": "今日头条",
-    "publishTime": "2027-01-02 02:18:19",
-    "heat": 2468673,
-    "trend": "stable",
+    "source": "抖音热榜",
+    "publishTime": "2027-01-02 10:56:45",
+    "heat": 8100954,
+    "trend": "rising",
     "sentiment": "neutral",
-    "riskLevel": "low",
-    "isHot": false,
+    "riskLevel": "medium",
+    "isHot": true,
     "isNew": true,
-    "excerpt": "",
+    "excerpt": "伊朗最高领袖的地堡遭袭...",
     "keywords": [
-      "美民主党",
-      "领袖称将",
-      "美民主党领袖"
+      "伊朗最高",
+      "领袖的地",
+      "伊朗最高领袖"
     ],
-    "platform": "toutiao",
-    "url": "https://www.toutiao.com/item//",
+    "platform": "douyin",
+    "url": "https://www.douyin.com/hot/2853276",
     "timeline": [
       {
-        "time": "02:18",
+        "time": "10:56",
         "title": "事件发现",
-        "desc": "今日头条 监测到该热点",
+        "desc": "抖音热榜 监测到该热点",
         "isKey": true
       }
     ],
     "analysis": {
       "sentiment": "neutral",
       "sentimentScore": 0.65,
-      "riskAssessment": "low",
+      "riskAssessment": "medium",
       "trendPrediction": "待观察",
       "keyPoints": [
         "事件正在发展中",
@@ -1519,29 +1518,29 @@
   },
   {
     "id": 39,
-    "title": "伊朗首都德黑兰发生爆炸",
+    "title": "蔡徐坤2027神图首发",
     "category": "社会",
-    "source": "今日头条",
-    "publishTime": "2027-01-02 02:18:19",
-    "heat": 2233748,
+    "source": "抖音热榜",
+    "publishTime": "2027-01-02 10:56:45",
+    "heat": 7867070,
     "trend": "stable",
     "sentiment": "neutral",
     "riskLevel": "low",
-    "isHot": false,
+    "isHot": true,
     "isNew": true,
-    "excerpt": "",
+    "excerpt": "蔡徐坤2027神图首发...",
     "keywords": [
-      "伊朗首都",
-      "德黑兰发",
-      "伊朗首都德黑"
+      "蔡徐坤2",
+      "027神",
+      "蔡徐坤202"
     ],
-    "platform": "toutiao",
-    "url": "https://www.toutiao.com/item//",
+    "platform": "douyin",
+    "url": "https://www.douyin.com/hot/2852205",
     "timeline": [
       {
-        "time": "02:18",
+        "time": "10:56",
         "title": "事件发现",
-        "desc": "今日头条 监测到该热点",
+        "desc": "抖音热榜 监测到该热点",
         "isKey": true
       }
     ],
@@ -1559,27 +1558,27 @@
   },
   {
     "id": 40,
-    "title": "胡彦斌常州一夜嗨唱四小时",
+    "title": "医生回应女子自称“28年没睡过觉”",
     "category": "社会",
     "source": "今日头条",
-    "publishTime": "2027-01-02 02:18:19",
-    "heat": 2021179,
+    "publishTime": "2027-01-02 10:56:45",
+    "heat": 7572281,
     "trend": "stable",
     "sentiment": "neutral",
     "riskLevel": "low",
-    "isHot": false,
+    "isHot": true,
     "isNew": true,
     "excerpt": "",
     "keywords": [
-      "胡彦斌常",
-      "州一夜嗨",
-      "胡彦斌常州一"
+      "医生回应",
+      "女子自称",
+      "医生回应女子"
     ],
     "platform": "toutiao",
     "url": "https://www.toutiao.com/item//",
     "timeline": [
       {
-        "time": "02:18",
+        "time": "10:56",
         "title": "事件发现",
         "desc": "今日头条 监测到该热点",
         "isKey": true
@@ -1602,7 +1601,7 @@
     "title": "悲惨世界",
     "category": "社会",
     "source": "豆瓣电影",
-    "publishTime": "2027-01-02 02:18:19",
+    "publishTime": "2027-01-02 10:56:45",
     "heat": 80000,
     "trend": "stable",
     "sentiment": "negative",
@@ -1617,7 +1616,7 @@
     "url": "https://movie.douban.com/subject/36778103/",
     "timeline": [
       {
-        "time": "02:18",
+        "time": "10:56",
         "title": "事件发现",
         "desc": "豆瓣电影 监测到该热点",
         "isKey": true
@@ -1640,7 +1639,7 @@
     "title": "以他人之名",
     "category": "社会",
     "source": "豆瓣电影",
-    "publishTime": "2027-01-02 02:18:19",
+    "publishTime": "2027-01-02 10:56:45",
     "heat": 80000,
     "trend": "stable",
     "sentiment": "neutral",
@@ -1656,7 +1655,7 @@
     "url": "https://movie.douban.com/subject/37854570/",
     "timeline": [
       {
-        "time": "02:18",
+        "time": "10:56",
         "title": "事件发现",
         "desc": "豆瓣电影 监测到该热点",
         "isKey": true
@@ -1676,10 +1675,10 @@
   },
   {
     "id": 43,
-    "title": "克里夫·布斯的惊险再冒险",
+    "title": "奥德赛",
     "category": "社会",
     "source": "豆瓣电影",
-    "publishTime": "2027-01-02 02:18:19",
+    "publishTime": "2027-01-02 10:56:45",
     "heat": 80000,
     "trend": "stable",
     "sentiment": "neutral",
@@ -1688,15 +1687,13 @@
     "isNew": true,
     "excerpt": "",
     "keywords": [
-      "克里夫·",
-      "布斯的惊",
-      "克里夫·布斯"
+      "奥德赛"
     ],
     "platform": "douban",
-    "url": "https://movie.douban.com/subject/37296243/",
+    "url": "https://movie.douban.com/subject/36808876/",
     "timeline": [
       {
-        "time": "02:18",
+        "time": "10:56",
         "title": "事件发现",
         "desc": "豆瓣电影 监测到该热点",
         "isKey": true
@@ -1716,11 +1713,11 @@
   },
   {
     "id": 44,
-    "title": "沙丘3",
+    "title": "沙丘2",
     "category": "社会",
     "source": "豆瓣电影",
-    "publishTime": "2027-01-02 02:18:19",
-    "heat": 70000,
+    "publishTime": "2027-01-02 10:56:45",
+    "heat": 80000,
     "trend": "stable",
     "sentiment": "neutral",
     "riskLevel": "low",
@@ -1728,13 +1725,13 @@
     "isNew": true,
     "excerpt": "",
     "keywords": [
-      "沙丘3"
+      "沙丘2"
     ],
     "platform": "douban",
-    "url": "https://movie.douban.com/subject/36787273/",
+    "url": "https://movie.douban.com/subject/35575567/",
     "timeline": [
       {
-        "time": "02:18",
+        "time": "10:56",
         "title": "事件发现",
         "desc": "豆瓣电影 监测到该热点",
         "isKey": true
@@ -1754,10 +1751,10 @@
   },
   {
     "id": 45,
-    "title": "林冲：风雪山神庙",
+    "title": "沙丘3",
     "category": "社会",
     "source": "豆瓣电影",
-    "publishTime": "2027-01-02 02:18:19",
+    "publishTime": "2027-01-02 10:56:45",
     "heat": 70000,
     "trend": "stable",
     "sentiment": "neutral",
@@ -1766,14 +1763,13 @@
     "isNew": true,
     "excerpt": "",
     "keywords": [
-      "林冲：风",
-      "林冲：风雪山"
+      "沙丘3"
     ],
     "platform": "douban",
-    "url": "https://movie.douban.com/subject/37215145/",
+    "url": "https://movie.douban.com/subject/36787273/",
     "timeline": [
       {
-        "time": "02:18",
+        "time": "10:56",
         "title": "事件发现",
         "desc": "豆瓣电影 监测到该热点",
         "isKey": true
@@ -1793,11 +1789,11 @@
   },
   {
     "id": 46,
-    "title": "复仇者联盟5",
+    "title": "林冲：风雪山神庙",
     "category": "社会",
     "source": "豆瓣电影",
-    "publishTime": "2027-01-02 02:18:19",
-    "heat": 50000,
+    "publishTime": "2027-01-02 10:56:45",
+    "heat": 70000,
     "trend": "stable",
     "sentiment": "neutral",
     "riskLevel": "low",
@@ -1805,14 +1801,14 @@
     "isNew": true,
     "excerpt": "",
     "keywords": [
-      "复仇者联",
-      "复仇者联盟5"
+      "林冲：风",
+      "林冲：风雪山"
     ],
     "platform": "douban",
-    "url": "https://movie.douban.com/subject/36011202/",
+    "url": "https://movie.douban.com/subject/37215145/",
     "timeline": [
       {
-        "time": "02:18",
+        "time": "10:56",
         "title": "事件发现",
         "desc": "豆瓣电影 监测到该热点",
         "isKey": true
@@ -1835,8 +1831,8 @@
     "title": "无名之辈：意义非凡",
     "category": "社会",
     "source": "豆瓣电影",
-    "publishTime": "2027-01-02 02:18:19",
-    "heat": 0,
+    "publishTime": "2027-01-02 10:56:45",
+    "heat": 50000,
     "trend": "stable",
     "sentiment": "neutral",
     "riskLevel": "low",
@@ -1852,7 +1848,7 @@
     "url": "https://movie.douban.com/subject/36311677/",
     "timeline": [
       {
-        "time": "02:18",
+        "time": "10:56",
         "title": "事件发现",
         "desc": "豆瓣电影 监测到该热点",
         "isKey": true
@@ -1872,11 +1868,11 @@
   },
   {
     "id": 48,
-    "title": "活久久",
+    "title": "复仇者联盟5",
     "category": "社会",
     "source": "豆瓣电影",
-    "publishTime": "2027-01-02 02:18:19",
-    "heat": 0,
+    "publishTime": "2027-01-02 10:56:45",
+    "heat": 50000,
     "trend": "stable",
     "sentiment": "neutral",
     "riskLevel": "low",
@@ -1884,13 +1880,14 @@
     "isNew": true,
     "excerpt": "",
     "keywords": [
-      "活久久"
+      "复仇者联",
+      "复仇者联盟5"
     ],
     "platform": "douban",
-    "url": "https://movie.douban.com/subject/38443833/",
+    "url": "https://movie.douban.com/subject/36011202/",
     "timeline": [
       {
-        "time": "02:18",
+        "time": "10:56",
         "title": "事件发现",
         "desc": "豆瓣电影 监测到该热点",
         "isKey": true
@@ -1910,10 +1907,10 @@
   },
   {
     "id": 49,
-    "title": "见春天",
+    "title": "活久久",
     "category": "社会",
     "source": "豆瓣电影",
-    "publishTime": "2027-01-02 02:18:19",
+    "publishTime": "2027-01-02 10:56:45",
     "heat": 0,
     "trend": "stable",
     "sentiment": "neutral",
@@ -1922,13 +1919,13 @@
     "isNew": true,
     "excerpt": "",
     "keywords": [
-      "见春天"
+      "活久久"
     ],
     "platform": "douban",
-    "url": "https://movie.douban.com/subject/37234528/",
+    "url": "https://movie.douban.com/subject/38443833/",
     "timeline": [
       {
-        "time": "02:18",
+        "time": "10:56",
         "title": "事件发现",
         "desc": "豆瓣电影 监测到该热点",
         "isKey": true
@@ -1948,10 +1945,10 @@
   },
   {
     "id": 50,
-    "title": "五月天5525大电影：昨日重现",
-    "category": "娱乐",
+    "title": "见春天",
+    "category": "社会",
     "source": "豆瓣电影",
-    "publishTime": "2027-01-02 02:18:19",
+    "publishTime": "2027-01-02 10:56:45",
     "heat": 0,
     "trend": "stable",
     "sentiment": "neutral",
@@ -1960,15 +1957,13 @@
     "isNew": true,
     "excerpt": "",
     "keywords": [
-      "五月天5",
-      "525大",
-      "五月天552"
+      "见春天"
     ],
     "platform": "douban",
-    "url": "https://movie.douban.com/subject/39065432/",
+    "url": "https://movie.douban.com/subject/37234528/",
     "timeline": [
       {
-        "time": "02:18",
+        "time": "10:56",
         "title": "事件发现",
         "desc": "豆瓣电影 监测到该热点",
         "isKey": true
